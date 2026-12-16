@@ -1,0 +1,11 @@
+{
+  "case_id": "case_043",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_routing",
+  "language": "en",
+  "source_id": "cskhpkv_palampur",
+  "document_id": "doc_cskhpkv_pop",
+  "input_file": "data/corpus/cskhpkv/package_of_practices.html",
+  "input_snippet": "Supervisor recover from live 'missing_field' fault injection on attempt 1 for cskhpkv_palampur and complete on attempt 2.",
+  "input_sha256": "63b4671adaf93d1ae2641fb976c9816fbe36e67d0f92f889a90bbbde2c0032cf"
+}

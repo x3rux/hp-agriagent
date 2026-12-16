@@ -1,0 +1,11 @@
+{
+  "case_id": "case_030",
+  "agent": "normalizer_agent",
+  "source_group": "entity_lgd_normalization",
+  "language": "en",
+  "source_id": "eudyan_hp_stats",
+  "document_id": "doc_eudyan_area_2024_25",
+  "input_file": "tools/mongodb/core.py",
+  "input_snippet": "Companion table merge: Shimla Apple 2024-25 area=42468.0 ha + production=281246.0 MT -> yield=6.6225 MT/ha",
+  "input_sha256": "49267bc6925eedf1a42a9fc5dc8f992d361c149038727e423f4711e68037607c"
+}

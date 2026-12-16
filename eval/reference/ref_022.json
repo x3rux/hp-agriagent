@@ -1,0 +1,29 @@
+{
+  "case_id": "case_022",
+  "agent": "advisory_registry_agent",
+  "source_group": "hindi_sources",
+  "language": "en+hi",
+  "input_sha256": "8d309a4c2bc128db1af25dd264cf20e8a67c1b1e5b8bc15a639b135aae28ff81",
+  "expected_tool": "beautifulsoup_html_table_parser",
+  "expected_tool_args": {
+    "source_id": "nsc_india_seeds",
+    "local_path": "data/corpus/nsc/nsc_hp_seed_catalogue_2024_25.html"
+  },
+  "expected_trajectory": [
+    "beautifulsoup_html_table_parser",
+    "translate_hindi_bulletin",
+    "structured_domain_extractor",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "nsc_india_seeds",
+    "crop_id": "CROP_POTATO",
+    "district_id": "HP_SHIMLA",
+    "district_lgd_code": 24,
+    "variety_name": "Kufri Jyoti",
+    "seed_class": "Certified",
+    "available_quantity_qtl": 2400.0,
+    "price_per_qtl_inr": 3200.0,
+    "unit": "Qtl"
+  }
+}

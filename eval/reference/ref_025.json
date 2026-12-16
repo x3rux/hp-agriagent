@@ -1,0 +1,20 @@
+{
+  "case_id": "case_025",
+  "agent": "normalizer_agent",
+  "source_group": "entity_lgd_normalization",
+  "language": "en",
+  "input_sha256": "ed27476b24d99559c40fd3f227b3a98ab460f0b3c9aedd99d97b0a94d9e9c226",
+  "expected_tool": "resolve_district",
+  "expected_tool_args": {
+    "raw_name": "Kinn-aur"
+  },
+  "expected_trajectory": [
+    "resolve_district",
+    "get_lgd_code"
+  ],
+  "reference_fields": {
+    "district_id": "HP_KINNAUR",
+    "district_name": "Kinnaur",
+    "district_lgd_code": 19
+  }
+}

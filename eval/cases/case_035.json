@@ -1,0 +1,11 @@
+{
+  "case_id": "case_035",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_fault_recovery",
+  "language": "en",
+  "source_id": "eudyan_hp_stats",
+  "document_id": "doc_eudyan_area_2024_25",
+  "input_file": "data/corpus/eudyan/area-2024-25.pdf",
+  "input_snippet": "Supervisor live fault injection (fault_inject='malformed_output'): Attempt 1 fails with ValueError -> Retry 1/2 succeeds on Attempt 2",
+  "input_sha256": "ca2d8a839b436cda527ecf1c6a6f21af8bff71fa832ce9431f14a31fdcb369e9"
+}

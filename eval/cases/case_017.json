@@ -1,0 +1,11 @@
+{
+  "case_id": "case_017",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "source_id": "cskhpkv_palampur",
+  "document_id": "doc_cskhpkv_pop",
+  "input_file": "data/corpus/cskhpkv/package_of_practices.html",
+  "input_snippet": "CSKHPKV Package of Practices | Tomato | Palam Pride | Release: 2008 | Yield: 32.0 t/ha | Bacterial wilt resistant | Solan",
+  "input_sha256": "2cefe1813768f828943f7db39d9ca96ef36447891af37b9af0e3720e5620fc36"
+}

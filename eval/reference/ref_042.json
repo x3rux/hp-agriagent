@@ -1,0 +1,22 @@
+{
+  "case_id": "case_042",
+  "agent": "supervisor_agent",
+  "source_group": "hindi_sources",
+  "language": "hi",
+  "input_sha256": "2c62a7a95da87df85205c954da06da9b6d4fb035e9ff4bc77f8efdfcc7959de6",
+  "expected_tool": "advisory_registry_agent",
+  "expected_tool_args": {
+    "source_id": "imd_shimla_weather",
+    "document_id": "doc_imd_shimla_hi"
+  },
+  "expected_trajectory": [
+    "route_classifier",
+    "advisory_registry_agent"
+  ],
+  "reference_fields": {
+    "modality": "manifest_known",
+    "domain": "advisory_registry",
+    "route": "advisory_registry_agent",
+    "status": "completed"
+  }
+}

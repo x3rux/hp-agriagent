@@ -1,0 +1,25 @@
+{
+  "case_id": "case_038",
+  "agent": "normalizer_agent",
+  "source_group": "entity_normalization",
+  "language": "en",
+  "input_sha256": "ddb3902b807ce45eecbe7881c6c519ce68a350857cb8546f4cb64e1f83b9db10",
+  "expected_tool": "normalize_unit",
+  "expected_tool_args": {
+    "raw_area_unit": "000 Ha",
+    "raw_prod_unit": "000 MT",
+    "area_val": 75.2,
+    "prod_val": 610.5
+  },
+  "expected_trajectory": [
+    "normalize_unit",
+    "validate_and_derive"
+  ],
+  "reference_fields": {
+    "unit": "ha & MT",
+    "area_ha": 75200.0,
+    "production_mt": 610500.0,
+    "yield_mt_per_ha": 8.1184,
+    "derived_yield": true
+  }
+}

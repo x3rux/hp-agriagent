@@ -1,0 +1,11 @@
+{
+  "case_id": "case_024",
+  "agent": "advisory_registry_agent",
+  "source_group": "hindi_sources",
+  "language": "hi",
+  "source_id": "imd_shimla_weather",
+  "document_id": "doc_imd_shimla_hi",
+  "input_file": "data/corpus/imd/Agro-Advisory-Service-Bulletin-Hindi.pdf",
+  "input_snippet": "भारत सरकार मौसम विज्ञान केंद्र शिमला | आगामी 7 दिनों के लिए कोई चेतावनी नहीं | राज्य में शुष्क मौसम और बागवानी सलाह",
+  "input_sha256": "aaf0f3bc7407909364947ad52db46109bb20bc0bb91e4c4db9100315c7f7932f"
+}

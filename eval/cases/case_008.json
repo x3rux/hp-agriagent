@@ -1,0 +1,11 @@
+{
+  "case_id": "case_008",
+  "agent": "stats_tables_agent",
+  "source_group": "csv_national_portals",
+  "language": "en",
+  "source_id": "apeda_exports",
+  "document_id": "doc_apeda_hp_exports",
+  "input_file": "data/corpus/apeda/hp_exports.csv",
+  "input_snippet": "APEDA HP Exports | Apple | 2023-24 | UAE | Quantity: 1420.5 MT | Value: 1125.4 INR Lakhs",
+  "input_sha256": "8407eb46faa91abaf3bcd8f67392a63430617bb64597ed6e1643fa3558a74ec7"
+}

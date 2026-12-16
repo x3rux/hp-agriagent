@@ -1,0 +1,11 @@
+{
+  "case_id": "case_012",
+  "agent": "stats_tables_agent",
+  "source_group": "hindi_sources",
+  "language": "hi+en",
+  "source_id": "hp_agri_production",
+  "document_id": "doc_hpagri_aar_2024_25",
+  "input_file": "data/corpus/hpagri/AAR-2024-25.pdf",
+  "input_snippet": "HP Agriculture Dept Annual Administrative Report 2024-25 (Scanned Hindi/English PDF -> OCR + companion table)",
+  "input_sha256": "ba74f9b403675f1a83d70914bb5032595d17e2942ec3f89b8946d8555eb47f23"
+}

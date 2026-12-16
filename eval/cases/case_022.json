@@ -1,0 +1,11 @@
+{
+  "case_id": "case_022",
+  "agent": "advisory_registry_agent",
+  "source_group": "hindi_sources",
+  "language": "en+hi",
+  "source_id": "nsc_india_seeds",
+  "document_id": "doc_nsc_seed_cat",
+  "input_file": "data/corpus/nsc/nsc_hp_seed_catalogue_2024_25.html",
+  "input_snippet": "NSC Seed Catalogue | Potato (आलू) | Kufri Jyoti | Certified | Grade A | Qty: 2400.0 Qtl | Price: 3200.0 INR/Qtl | Spring 2024-25 | Shimla",
+  "input_sha256": "8d309a4c2bc128db1af25dd264cf20e8a67c1b1e5b8bc15a639b135aae28ff81"
+}

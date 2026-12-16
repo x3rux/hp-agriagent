@@ -1,0 +1,27 @@
+{
+  "case_id": "case_004",
+  "agent": "stats_tables_agent",
+  "source_group": "eudyan_pdf_english",
+  "language": "en",
+  "input_sha256": "1a67a8655f2e03ac0703a2f815e0925dde877575291af9036bcb4bba8470cd5b",
+  "expected_tool": "extract_eudyan_pdf_tables",
+  "expected_tool_args": {
+    "path": "data/corpus/eudyan/districtwise-area-2021-22.pdf",
+    "strategy": "pdfplumber"
+  },
+  "expected_trajectory": [
+    "inspect_scanned_pdf",
+    "extract_eudyan_pdf_tables",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "eudyan_hp_stats",
+    "crop_id": "CROP_WALNUT",
+    "district_id": "HP_SHIMLA",
+    "district_lgd_code": 24,
+    "year": "2021-22",
+    "season": "Annual",
+    "unit": "ha",
+    "page": 1
+  }
+}

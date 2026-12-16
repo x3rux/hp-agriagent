@@ -1,0 +1,27 @@
+{
+  "case_id": "case_014",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "input_sha256": "e41f8680a63b960095674f32cf7c6662c3a408d581b353bd6f8a00db99482e0a",
+  "expected_tool": "pymupdf+rapidocr_hybrid",
+  "expected_tool_args": {
+    "source_id": "eudyan_apple_spray",
+    "local_path": "data/corpus/eudyan/1699-horti-2026-eng.pdf"
+  },
+  "expected_trajectory": [
+    "pymupdf+rapidocr_hybrid",
+    "structured_domain_extractor",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "eudyan_apple_spray",
+    "crop_id": "CROP_APPLE",
+    "district_id": "HP_STATE",
+    "district_lgd_code": 2,
+    "advisory_type": "spray_schedule",
+    "growth_stage": "2. Pink Bud",
+    "pest_disease_target": "Apple Scab, Powdery Mildew & Core Rot",
+    "page": 2
+  }
+}

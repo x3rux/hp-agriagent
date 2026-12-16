@@ -1,0 +1,11 @@
+{
+  "case_id": "case_038",
+  "agent": "normalizer_agent",
+  "source_group": "entity_normalization",
+  "language": "en",
+  "source_id": "nhb_statistics",
+  "document_id": "doc_nhb_stats",
+  "input_file": "data/corpus/nhb/hp_horticulture_nhb.csv",
+  "input_snippet": "Normalize NHB '000 Ha (75.20) and '000 MT (610.50) into canonical ha & MT with derived yield.",
+  "input_sha256": "ddb3902b807ce45eecbe7881c6c519ce68a350857cb8546f4cb64e1f83b9db10"
+}

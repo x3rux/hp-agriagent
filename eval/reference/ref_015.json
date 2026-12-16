@@ -1,0 +1,26 @@
+{
+  "case_id": "case_015",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "input_sha256": "260d4f30dbc8755ab0b3be3550bc51a025fe3ac35919d113b6f55b2f4dd8692a",
+  "expected_tool": "pymupdf+rapidocr_hybrid",
+  "expected_tool_args": {
+    "source_id": "eudyan_apple_spray",
+    "local_path": "data/corpus/eudyan/1699-horti-2026-eng.pdf"
+  },
+  "expected_trajectory": [
+    "pymupdf+rapidocr_hybrid",
+    "structured_domain_extractor",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "eudyan_apple_spray",
+    "crop_id": "CROP_APPLE",
+    "district_id": "HP_STATE",
+    "district_lgd_code": 2,
+    "advisory_type": "spray_schedule",
+    "growth_stage": "8. Post-Harvest / Leaf Fall",
+    "page": 6
+  }
+}

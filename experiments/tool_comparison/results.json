@@ -1,0 +1,374 @@
+{
+  "experiment_1_pdf_table_tools": [
+    {
+      "pdf": "eudyan/area-2024-25.pdf",
+      "pypdf_text_chars": 2260,
+      "pypdf_tables_structured": 0,
+      "pypdf_ms": 174.8,
+      "pymupdf_observations": 481,
+      "pymupdf_resolved_district_cells": 481,
+      "pymupdf_ms": 368.2,
+      "pdfplumber_raw_split_header_errors": 0,
+      "pdfplumber_repaired_observations": 481,
+      "pdfplumber_repaired_resolved_cells": 481,
+      "pdfplumber_header_repairs": [],
+      "pdfplumber_ms": 513.1
+    },
+    {
+      "pdf": "eudyan/production-2024-25-1.pdf",
+      "pypdf_text_chars": 2261,
+      "pypdf_tables_structured": 0,
+      "pypdf_ms": 108.4,
+      "pymupdf_observations": 494,
+      "pymupdf_resolved_district_cells": 494,
+      "pymupdf_ms": 390.1,
+      "pdfplumber_raw_split_header_errors": 0,
+      "pdfplumber_repaired_observations": 494,
+      "pdfplumber_repaired_resolved_cells": 494,
+      "pdfplumber_header_repairs": [],
+      "pdfplumber_ms": 602.9
+    },
+    {
+      "pdf": "eudyan/districtwise-area-2021-22.pdf",
+      "pypdf_text_chars": 2310,
+      "pypdf_tables_structured": 0,
+      "pypdf_ms": 115.1,
+      "pymupdf_observations": 494,
+      "pymupdf_resolved_district_cells": 494,
+      "pymupdf_ms": 379.4,
+      "pdfplumber_raw_split_header_errors": 0,
+      "pdfplumber_repaired_observations": 494,
+      "pdfplumber_repaired_resolved_cells": 494,
+      "pdfplumber_header_repairs": [],
+      "pdfplumber_ms": 543.8
+    },
+    {
+      "pdf": "eudyan/a-2023.pdf",
+      "pypdf_text_chars": 2255,
+      "pypdf_tables_structured": 0,
+      "pypdf_ms": 226.2,
+      "pymupdf_observations": 494,
+      "pymupdf_resolved_district_cells": 494,
+      "pymupdf_ms": 386.8,
+      "pdfplumber_raw_split_header_errors": 0,
+      "pdfplumber_repaired_observations": 494,
+      "pdfplumber_repaired_resolved_cells": 494,
+      "pdfplumber_header_repairs": [],
+      "pdfplumber_ms": 509.8
+    },
+    {
+      "pdf": "eudyan/p-2022.pdf",
+      "pypdf_text_chars": 2261,
+      "pypdf_tables_structured": 0,
+      "pypdf_ms": 277.0,
+      "pymupdf_observations": 494,
+      "pymupdf_resolved_district_cells": 494,
+      "pymupdf_ms": 381.5,
+      "pdfplumber_raw_split_header_errors": 0,
+      "pdfplumber_repaired_observations": 494,
+      "pdfplumber_repaired_resolved_cells": 494,
+      "pdfplumber_header_repairs": [],
+      "pdfplumber_ms": 590.0
+    },
+    {
+      "pdf": "eudyan/p-2023.pdf",
+      "pypdf_text_chars": 2194,
+      "pypdf_tables_structured": 0,
+      "pypdf_ms": 103.7,
+      "pymupdf_observations": 494,
+      "pymupdf_resolved_district_cells": 494,
+      "pymupdf_ms": 428.1,
+      "pdfplumber_raw_split_header_errors": 0,
+      "pdfplumber_repaired_observations": 494,
+      "pdfplumber_repaired_resolved_cells": 494,
+      "pdfplumber_header_repairs": [],
+      "pdfplumber_ms": 538.0
+    },
+    {
+      "pdf": "eudyan/eudyan-data-2025-26.pdf",
+      "pypdf_text_chars": 4485,
+      "pypdf_tables_structured": 0,
+      "pypdf_ms": 247.4,
+      "pymupdf_observations": 962,
+      "pymupdf_resolved_district_cells": 962,
+      "pymupdf_ms": 969.4,
+      "pdfplumber_raw_split_header_errors": 4,
+      "pdfplumber_repaired_observations": 962,
+      "pdfplumber_repaired_resolved_cells": 962,
+      "pdfplumber_header_repairs": [
+        "Repaired split column headers at cols (3,4): ['Chamba', 'Hamirpu'] -> ['Chamba', 'Hamirpur']",
+        "Repaired split column headers at cols (4,5): ['Hamirpur', 'rKangra'] -> ['Hamirpur', 'Kangra']",
+        "Repaired split column headers at cols (3,4): ['Chamba', 'Hamirpu'] -> ['Chamba', 'Hamirpur']",
+        "Repaired split column headers at cols (4,5): ['Hamirpur', 'rKangra'] -> ['Hamirpur', 'Kangra']"
+      ],
+      "pdfplumber_ms": 1101.0
+    }
+  ],
+  "experiment_2_entity_normalization": {
+    "total_test_cases": 26,
+    "exact_match_accuracy": 19.23,
+    "rapidfuzz_only_accuracy": 53.85,
+    "bilingual_gazetteer_hybrid_accuracy": 100.0,
+    "details": [
+      {
+        "type": "district",
+        "raw": "Bilaspur",
+        "gold": "HP_BILASPUR",
+        "exact_match": true,
+        "rapidfuzz_only": true,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "district",
+        "raw": "chamba",
+        "gold": "HP_CHAMBA",
+        "exact_match": true,
+        "rapidfuzz_only": true,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "district",
+        "raw": "Hamirpur",
+        "gold": "HP_HAMIRPUR",
+        "exact_match": true,
+        "rapidfuzz_only": true,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "district",
+        "raw": "Hamirpu",
+        "gold": "HP_HAMIRPUR",
+        "exact_match": false,
+        "rapidfuzz_only": true,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "district",
+        "raw": "rKangra",
+        "gold": "HP_KANGRA",
+        "exact_match": false,
+        "rapidfuzz_only": true,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "district",
+        "raw": "Kinnour",
+        "gold": "HP_KINNAUR",
+        "exact_match": false,
+        "rapidfuzz_only": true,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "district",
+        "raw": "Kinn-aur",
+        "gold": "HP_KINNAUR",
+        "exact_match": false,
+        "rapidfuzz_only": true,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "district",
+        "raw": "kullu",
+        "gold": "HP_KULLU",
+        "exact_match": true,
+        "rapidfuzz_only": true,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "district",
+        "raw": "L/Spiti",
+        "gold": "HP_LAHAUL_SPITI",
+        "exact_match": false,
+        "rapidfuzz_only": false,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "district",
+        "raw": "Lahaul Spiti",
+        "gold": "HP_LAHAUL_SPITI",
+        "exact_match": false,
+        "rapidfuzz_only": true,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "district",
+        "raw": "Lahaul-Spiti",
+        "gold": "HP_LAHAUL_SPITI",
+        "exact_match": false,
+        "rapidfuzz_only": true,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "district",
+        "raw": "Sirmour",
+        "gold": "HP_SIRMAUR",
+        "exact_match": false,
+        "rapidfuzz_only": true,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "district",
+        "raw": "Total",
+        "gold": "HP_STATE",
+        "exact_match": false,
+        "rapidfuzz_only": true,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "district",
+        "raw": "हिमाचल प्रदेश",
+        "gold": "HP_STATE",
+        "exact_match": false,
+        "rapidfuzz_only": false,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "district",
+        "raw": "शिमला",
+        "gold": "HP_SHIMLA",
+        "exact_match": false,
+        "rapidfuzz_only": false,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "district",
+        "raw": "लाहौल और स्पीति",
+        "gold": "HP_LAHAUL_SPITI",
+        "exact_match": false,
+        "rapidfuzz_only": false,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "crop",
+        "raw": "Apple",
+        "gold": "CROP_APPLE",
+        "exact_match": true,
+        "rapidfuzz_only": true,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "crop",
+        "raw": "I. मक्की",
+        "gold": "CROP_MAIZE",
+        "exact_match": false,
+        "rapidfuzz_only": false,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "crop",
+        "raw": "II. धान",
+        "gold": "CROP_PADDY",
+        "exact_match": false,
+        "rapidfuzz_only": false,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "crop",
+        "raw": "I. गेहूं",
+        "gold": "CROP_WHEAT",
+        "exact_match": false,
+        "rapidfuzz_only": false,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "crop",
+        "raw": "II. जौ",
+        "gold": "CROP_BARLEY",
+        "exact_match": false,
+        "rapidfuzz_only": false,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "crop",
+        "raw": "2. दलहन",
+        "gold": "CROP_PULSES",
+        "exact_match": false,
+        "rapidfuzz_only": false,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "crop",
+        "raw": "3. तिलहन",
+        "gold": "CROP_OILSEEDS",
+        "exact_match": false,
+        "rapidfuzz_only": false,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "crop",
+        "raw": "आलू",
+        "gold": "CROP_POTATO",
+        "exact_match": false,
+        "rapidfuzz_only": false,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "crop",
+        "raw": "सब्जियां",
+        "gold": "CROP_VEGETABLES",
+        "exact_match": false,
+        "rapidfuzz_only": false,
+        "bilingual_gazetteer": true
+      },
+      {
+        "type": "crop",
+        "raw": "Dry Walnut",
+        "gold": "CROP_WALNUT",
+        "exact_match": false,
+        "rapidfuzz_only": true,
+        "bilingual_gazetteer": true
+      }
+    ]
+  },
+  "experiment_3_hindi_and_scanned": {
+    "hindi_html_tables_parsed": 3,
+    "total_non_empty_cells": 287,
+    "naive_float_parsed_cells": 239,
+    "composite_aware_parsed_cells": 287,
+    "composite_cells_recovered": 16,
+    "sample_composite_cells": [
+      "3. तिलहन (2015-16, क्षेत्र): '10.13 (खरीफ 0.724 + रबी 9.404)' -> 10.13",
+      "3. तिलहन (2016-17, क्षेत्र): '11.98 (खरीफ 2.521 + रबी 9.458)' -> 11.98",
+      "3. तिलहन (2017-18, क्षेत्र): '9.846 (खरीफ 0.717 + रबी 9.129)' -> 9.846",
+      "3. तिलहन (2018-19, क्षेत्र): '10.267 (खरीफ 0.923 + रबी 9.344)' -> 10.267",
+      "3. तिलहन (2019-20, क्षेत्र): '10.404 (खरीफ 0.979 + रबी 9.425)' -> 10.404"
+    ],
+    "scanned_pdf_inspection": {
+      "file": "C:\\Users\\Ayush\\Documents\\ai_project\\actual\\CS-F407-Project\\data\\corpus\\hpagri\\AAR-2024-25.pdf",
+      "total_pages": 36,
+      "sampled_pages": [
+        {
+          "page": 1,
+          "char_count": 0,
+          "image_count": 1,
+          "is_scanned_image_page": true
+        },
+        {
+          "page": 2,
+          "char_count": 1617,
+          "image_count": 0,
+          "is_scanned_image_page": false
+        },
+        {
+          "page": 3,
+          "char_count": 1031,
+          "image_count": 0,
+          "is_scanned_image_page": false
+        },
+        {
+          "page": 4,
+          "char_count": 1271,
+          "image_count": 0,
+          "is_scanned_image_page": false
+        },
+        {
+          "page": 5,
+          "char_count": 2219,
+          "image_count": 0,
+          "is_scanned_image_page": false
+        }
+      ],
+      "requires_ocr": true
+    }
+  }
+}

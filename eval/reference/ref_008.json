@@ -1,0 +1,23 @@
+{
+  "case_id": "case_008",
+  "agent": "stats_tables_agent",
+  "source_group": "csv_national_portals",
+  "language": "en",
+  "input_sha256": "8407eb46faa91abaf3bcd8f67392a63430617bb64597ed6e1643fa3558a74ec7",
+  "expected_tool": "extract_csv_stat_table",
+  "expected_tool_args": {
+    "path": "data/corpus/apeda/hp_exports.csv"
+  },
+  "expected_trajectory": [
+    "extract_csv_stat_table",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "apeda_exports",
+    "crop_id": "CROP_APPLE",
+    "district_id": "HP_STATE",
+    "district_lgd_code": 2,
+    "year": "2023-24",
+    "unit": "MT"
+  }
+}

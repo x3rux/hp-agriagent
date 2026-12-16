@@ -1,0 +1,11 @@
+{
+  "case_id": "case_009",
+  "agent": "stats_tables_agent",
+  "source_group": "hindi_sources",
+  "language": "hi",
+  "source_id": "hp_agri_production",
+  "document_id": "doc_hpagri_prod_hi",
+  "input_file": "data/corpus/hpagri/production_hi.html",
+  "input_snippet": "फसल का नाम: मक्की (खरीफ) | वर्ष 2020-21 अंतिम आकलन | क्षेत्र ('000 हे.): 267.41 | उत्पादन ('000 मी. टन): 725.01",
+  "input_sha256": "e4d2f6136c8dfac10b779f0808ea115275b48fe130194de9573ccb5cfa4f8000"
+}

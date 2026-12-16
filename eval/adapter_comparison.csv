@@ -1,0 +1,14 @@
+case_id,agent,source_id,document_id,input_sha256,file_sha256_overlap,entity_overlap,base_model,adapter_model,ref_fields_count,base_matched_fields,base_f1,adapter_matched_fields,adapter_f1,delta_f1,base_json_valid,adapter_json_valid
+case_013,advisory_registry_agent,eudyan_apple_spray,doc_eudyan_apple_spray_2026,9a0532dbbaf328db,0,0,HuggingFaceTB/SmolLM2-135M-Instruct,models/hp_agri_lora_adapter (PEFT LoRA r=16),8,0,0.0,7,0.875,0.875,0,1
+case_014,advisory_registry_agent,eudyan_apple_spray,doc_eudyan_apple_spray_2026,e41f8680a63b9600,0,0,HuggingFaceTB/SmolLM2-135M-Instruct,models/hp_agri_lora_adapter (PEFT LoRA r=16),8,0,0.0,7,0.875,0.875,0,1
+case_015,advisory_registry_agent,eudyan_apple_spray,doc_eudyan_apple_spray_2026,260d4f30dbc8755a,0,0,HuggingFaceTB/SmolLM2-135M-Instruct,models/hp_agri_lora_adapter (PEFT LoRA r=16),7,0,0.0,6,0.8571,0.8571,1,1
+case_016,advisory_registry_agent,cskhpkv_palampur,doc_cskhpkv_pop,3b2e3d4b1dd7078b,0,0,HuggingFaceTB/SmolLM2-135M-Instruct,models/hp_agri_lora_adapter (PEFT LoRA r=16),8,0,0.0,8,1.0,1.0,1,1
+case_017,advisory_registry_agent,cskhpkv_palampur,doc_cskhpkv_pop,2cefe1813768f828,0,0,HuggingFaceTB/SmolLM2-135M-Instruct,models/hp_agri_lora_adapter (PEFT LoRA r=16),8,0,0.0,8,1.0,1.0,1,1
+case_018,advisory_registry_agent,cskhpkv_palampur,doc_cskhpkv_pop,8698eae72a22820c,0,0,HuggingFaceTB/SmolLM2-135M-Instruct,models/hp_agri_lora_adapter (PEFT LoRA r=16),6,0,0.0,6,1.0,1.0,1,1
+case_019,advisory_registry_agent,icar_cpri_shimla,doc_icarcpri_varieties,fe1af93d5927a357,0,0,HuggingFaceTB/SmolLM2-135M-Instruct,models/hp_agri_lora_adapter (PEFT LoRA r=16),9,0,0.0,8,0.8889,0.8889,0,1
+case_020,advisory_registry_agent,icar_cpri_shimla,doc_icarcpri_varieties,0051161352e8c158,0,0,HuggingFaceTB/SmolLM2-135M-Instruct,models/hp_agri_lora_adapter (PEFT LoRA r=16),9,0,0.0,8,0.8889,0.8889,0,1
+case_021,advisory_registry_agent,nsc_india_seeds,doc_nsc_seed_cat,a20535745c5eae9c,0,0,HuggingFaceTB/SmolLM2-135M-Instruct,models/hp_agri_lora_adapter (PEFT LoRA r=16),9,0,0.0,9,1.0,1.0,0,1
+case_022,advisory_registry_agent,nsc_india_seeds,doc_nsc_seed_cat,8d309a4c2bc128db,0,0,HuggingFaceTB/SmolLM2-135M-Instruct,models/hp_agri_lora_adapter (PEFT LoRA r=16),9,0,0.0,9,1.0,1.0,0,1
+case_023,advisory_registry_agent,imd_shimla_weather,doc_imd_shimla,041c7b5736cfff4e,0,0,HuggingFaceTB/SmolLM2-135M-Instruct,models/hp_agri_lora_adapter (PEFT LoRA r=16),9,0,0.0,9,1.0,1.0,1,1
+case_024,advisory_registry_agent,imd_shimla_weather,doc_imd_shimla_hi,aaf0f3bc74079093,0,0,HuggingFaceTB/SmolLM2-135M-Instruct,models/hp_agri_lora_adapter (PEFT LoRA r=16),7,0,0.0,5,0.7143,0.7143,0,1
+OVERALL_MACRO_SUMMARY,advisory_registry_agent,ALL_12_DISJOINT_HELD_OUT_CASES,ZERO_FILE_AND_ENTITY_OVERLAP,0_CONTAMINATION,0,0,HuggingFaceTB/SmolLM2-135M-Instruct,"PEFT LoRA r=16 (base=14068.56ms, adapter=19422.44ms)",97,0,0.0,90,0.9249,0.9249,5,12

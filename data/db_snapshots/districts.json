@@ -1,0 +1,195 @@
+[
+  {
+    "district_id": "HP_BILASPUR",
+    "name_en": "Bilaspur",
+    "name_hi": "बिलासपुर",
+    "lgd_code": 15,
+    "agro_climatic_zone": "Zone-I (Sub-Mountain & Low Hills Subtropical)",
+    "aliases": [
+      "bilaspur",
+      "bilas pur",
+      "बिलासपुर"
+    ]
+  },
+  {
+    "district_id": "HP_CHAMBA",
+    "name_en": "Chamba",
+    "name_hi": "चंबा",
+    "lgd_code": 16,
+    "agro_climatic_zone": "Zone-III (High Hills Temperate Wet)",
+    "aliases": [
+      "chamba",
+      "चंबा",
+      "चम्बा"
+    ]
+  },
+  {
+    "district_id": "HP_HAMIRPUR",
+    "name_en": "Hamirpur",
+    "name_hi": "हमीरपुर",
+    "lgd_code": 17,
+    "agro_climatic_zone": "Zone-I (Sub-Mountain & Low Hills Subtropical)",
+    "aliases": [
+      "hamirpur",
+      "hamirpu",
+      "हमीरपुर"
+    ]
+  },
+  {
+    "district_id": "HP_KANGRA",
+    "name_en": "Kangra",
+    "name_hi": "कांगड़ा",
+    "lgd_code": 18,
+    "agro_climatic_zone": "Zone-II (Mid Hills Sub-Humid)",
+    "aliases": [
+      "kangra",
+      "rkangra",
+      "कांगड़ा",
+      "कांगडा",
+      "dharamshala",
+      "palampur"
+    ]
+  },
+  {
+    "district_id": "HP_KINNAUR",
+    "name_en": "Kinnaur",
+    "name_hi": "किन्नौर",
+    "lgd_code": 19,
+    "agro_climatic_zone": "Zone-IV (High Hills Temperate Dry)",
+    "aliases": [
+      "kinnaur",
+      "kinnour",
+      "kinour",
+      "kinn-aur",
+      "kinn- aur",
+      "किन्नौर",
+      "reckong peo"
+    ]
+  },
+  {
+    "district_id": "HP_KULLU",
+    "name_en": "Kullu",
+    "name_hi": "कुल्लू",
+    "lgd_code": 20,
+    "agro_climatic_zone": "Zone-III (High Hills Temperate Wet)",
+    "aliases": [
+      "kullu",
+      "kulu",
+      "कुल्लू",
+      "kullu valley"
+    ]
+  },
+  {
+    "district_id": "HP_LAHAUL_SPITI",
+    "name_en": "Lahaul & Spiti",
+    "name_hi": "लाहौल और स्पीति",
+    "lgd_code": 21,
+    "agro_climatic_zone": "Zone-IV (High Hills Temperate Dry)",
+    "aliases": [
+      "lahaul & spiti",
+      "lahaul and spiti",
+      "lahaul spiti",
+      "lahaul-spiti",
+      "l/spiti",
+      "l / spiti",
+      "lahul & spiti",
+      "lahul and spiti",
+      "lahul spiti",
+      "l&s",
+      "l & s",
+      "l. & s.",
+      "लाहौल और स्पीति",
+      "लाहौल स्पीति",
+      "लाहौल-स्पीति"
+    ]
+  },
+  {
+    "district_id": "HP_MANDI",
+    "name_en": "Mandi",
+    "name_hi": "मंडी",
+    "lgd_code": 22,
+    "agro_climatic_zone": "Zone-II (Mid Hills Sub-Humid)",
+    "aliases": [
+      "mandi",
+      "मंडी",
+      "मण्डी",
+      "sundernagar"
+    ]
+  },
+  {
+    "district_id": "HP_SHIMLA",
+    "name_en": "Shimla",
+    "name_hi": "शिमला",
+    "lgd_code": 24,
+    "agro_climatic_zone": "Zone-III (High Hills Temperate Wet)",
+    "aliases": [
+      "shimla",
+      "simla",
+      "शिमला",
+      "rohru",
+      "kotkhai",
+      "theog"
+    ]
+  },
+  {
+    "district_id": "HP_SIRMAUR",
+    "name_en": "Sirmaur",
+    "name_hi": "सिरमौर",
+    "lgd_code": 23,
+    "agro_climatic_zone": "Zone-II (Mid Hills Sub-Humid)",
+    "aliases": [
+      "sirmaur",
+      "sirmour",
+      "sirmur",
+      "सिरमौर",
+      "nahan",
+      "paonta sahib"
+    ]
+  },
+  {
+    "district_id": "HP_SOLAN",
+    "name_en": "Solan",
+    "name_hi": "सोलन",
+    "lgd_code": 25,
+    "agro_climatic_zone": "Zone-II (Mid Hills Sub-Humid)",
+    "aliases": [
+      "solan",
+      "सोलन",
+      "nauni"
+    ]
+  },
+  {
+    "district_id": "HP_UNA",
+    "name_en": "Una",
+    "name_hi": "ऊना",
+    "lgd_code": 26,
+    "agro_climatic_zone": "Zone-I (Sub-Mountain & Low Hills Subtropical)",
+    "aliases": [
+      "una",
+      "ऊना",
+      "उना"
+    ]
+  },
+  {
+    "district_id": "HP_STATE",
+    "name_en": "Himachal Pradesh (State Total)",
+    "name_hi": "हिमाचल प्रदेश (कुल)",
+    "lgd_code": 2,
+    "agro_climatic_zone": "All Zones (State Aggregate)",
+    "aliases": [
+      "himachal pradesh",
+      "h.p.",
+      "hp",
+      "hp_state",
+      "state total",
+      "total",
+      "grand total",
+      "total h.p.",
+      "all districts",
+      "कुल",
+      "हिमाचल प्रदेश",
+      "हि० प्र०",
+      "हि.प्र."
+    ]
+  }
+]

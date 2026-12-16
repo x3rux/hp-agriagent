@@ -1,0 +1,12 @@
+crop,district,year,season,area_ha,production_mt,yield_mt_per_ha,unit_area,unit_prod
+Wheat,Himachal Pradesh,2021-22,Rabi,320220,640440,2.00,Ha,MT
+Wheat,Himachal Pradesh,2022-23,Rabi,319476,612800,1.92,Ha,MT
+Wheat,Himachal Pradesh,2023-24,Rabi,324000,635040,1.96,Ha,MT
+Maize,Himachal Pradesh,2021-22,Kharif,262990,703260,2.67,Ha,MT
+Maize,Himachal Pradesh,2022-23,Kharif,255539,708420,2.77,Ha,MT
+Maize,Himachal Pradesh,2023-24,Kharif,253030,695830,2.75,Ha,MT
+Paddy (Rice),Himachal Pradesh,2021-22,Kharif,67120,141620,2.11,Ha,MT
+Paddy (Rice),Himachal Pradesh,2022-23,Kharif,66450,138880,2.09,Ha,MT
+Paddy (Rice),Himachal Pradesh,2023-24,Kharif,65900,139710,2.12,Ha,MT
+Potato,Himachal Pradesh,2022-23,Kharif,15250,204350,13.40,Ha,MT
+Potato,Himachal Pradesh,2023-24,Kharif,15400,209440,13.60,Ha,MT

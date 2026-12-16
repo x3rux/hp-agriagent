@@ -1,0 +1,28 @@
+{
+  "case_id": "case_001",
+  "agent": "stats_tables_agent",
+  "source_group": "eudyan_pdf_english",
+  "language": "en",
+  "input_sha256": "ce6730a24bfaaadb8e427fc8a6e2f7b4a6d379bd7adcb37360e0b307bc6ad354",
+  "expected_tool": "extract_eudyan_pdf_tables",
+  "expected_tool_args": {
+    "path": "data/corpus/eudyan/area-2024-25.pdf",
+    "strategy": "pdfplumber"
+  },
+  "expected_trajectory": [
+    "inspect_scanned_pdf",
+    "extract_eudyan_pdf_tables",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "eudyan_hp_stats",
+    "crop_id": "CROP_APPLE",
+    "district_id": "HP_SHIMLA",
+    "district_lgd_code": 24,
+    "year": "2024-25",
+    "season": "Annual",
+    "area_ha": 42468.0,
+    "unit": "ha",
+    "page": 1
+  }
+}

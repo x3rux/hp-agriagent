@@ -1,0 +1,11 @@
+{
+  "case_id": "case_004",
+  "agent": "stats_tables_agent",
+  "source_group": "eudyan_pdf_english",
+  "language": "en",
+  "source_id": "eudyan_hp_stats",
+  "document_id": "doc_eudyan_area_2021_22",
+  "input_file": "data/corpus/eudyan/districtwise-area-2021-22.pdf",
+  "input_snippet": "District Wise Area Under Different Fruit (2021-22) | Walnut | Kullu & Mandi & Shimla | Unit: Hectares",
+  "input_sha256": "1a67a8655f2e03ac0703a2f815e0925dde877575291af9036bcb4bba8470cd5b"
+}

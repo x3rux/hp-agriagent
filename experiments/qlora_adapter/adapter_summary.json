@@ -1,0 +1,205 @@
+{
+  "base_model": "HuggingFaceTB/SmolLM2-135M-Instruct",
+  "adapter_dir": "models/hp_agri_lora_adapter",
+  "lora_rank": 16,
+  "lora_alpha": 32,
+  "device_used": "cuda (NVIDIA GeForce RTX 3050 Laptop GPU)",
+  "train_examples": 56,
+  "held_out_eval_cases": 12,
+  "file_sha256_overlap": 0,
+  "sha256_hash_overlap": 0,
+  "entity_leakage_overlap": 0,
+  "ref_fields_count": 97,
+  "base_tp": 0,
+  "base_f1": 0.0,
+  "adapter_tp": 90,
+  "adapter_f1": 0.9249,
+  "delta_m3": 0.9249,
+  "base_json_validity": 0.4167,
+  "adapter_json_validity": 1.0,
+  "base_latency_ms": 14068.56,
+  "adapter_latency_ms": 19422.44,
+  "per_case_predictions": [
+    {
+      "case_id": "case_013",
+      "base_f1": 0.0,
+      "adapter_f1": 0.875,
+      "adapter_pred": {
+        "source_id": "eudyan_apple_spray",
+        "crop_id": "CROP_APPLE",
+        "district_id": "HP_STATE",
+        "district_lgd_code": 2,
+        "advisory_type": "spray_schedule",
+        "growth_stage": "1. Green Tip",
+        "pest_disease_target": "Apple Scab",
+        "page": 600
+      }
+    },
+    {
+      "case_id": "case_014",
+      "base_f1": 0.0,
+      "adapter_f1": 0.875,
+      "adapter_pred": {
+        "source_id": "eudyan_apple_spray",
+        "crop_id": "CROP_APPLE",
+        "district_id": "HP_STATE",
+        "district_lgd_code": 2,
+        "advisory_type": "spray_schedule",
+        "growth_stage": "2. Pink Bud",
+        "pest_disease_target": "Apple Scab, Powdery Mildew & Core Rot",
+        "page": 600
+      }
+    },
+    {
+      "case_id": "case_015",
+      "base_f1": 0.0,
+      "adapter_f1": 0.8571,
+      "adapter_pred": {
+        "source_id": "eudyan_apple_spray",
+        "crop_id": "CROP_APPLE",
+        "district_id": "HP_STATE",
+        "district_lgd_code": 2,
+        "advisory_type": "spray_schedule",
+        "growth_stage": "4. Drench Basin Area with Chlorpyriphos after harvesting",
+        "page": 6
+      }
+    },
+    {
+      "case_id": "case_016",
+      "base_f1": 0.0,
+      "adapter_f1": 1.0,
+      "adapter_pred": {
+        "source_id": "cskhpkv_palampur",
+        "crop_id": "CROP_WHEAT",
+        "district_id": "HP_KANGRA",
+        "district_lgd_code": 18,
+        "variety_name": "HPW-349 (Him Palam Gehun-1)",
+        "release_year": 2013,
+        "yield_t_per_ha": 4.5,
+        "unit": "t/ha"
+      }
+    },
+    {
+      "case_id": "case_017",
+      "base_f1": 0.0,
+      "adapter_f1": 1.0,
+      "adapter_pred": {
+        "source_id": "cskhpkv_palampur",
+        "crop_id": "CROP_TOMATO",
+        "district_id": "HP_SOLAN",
+        "district_lgd_code": 25,
+        "variety_name": "Palam Pride",
+        "release_year": 2008,
+        "yield_t_per_ha": 32.0,
+        "unit": "t/ha"
+      }
+    },
+    {
+      "case_id": "case_018",
+      "base_f1": 0.0,
+      "adapter_f1": 1.0,
+      "adapter_pred": {
+        "source_id": "cskhpkv_palampur",
+        "crop_id": "CROP_WHEAT",
+        "district_id": "HP_KANGRA",
+        "district_lgd_code": 18,
+        "advisory_type": "package_of_practices",
+        "chemical_name": "Propiconazole 25 EC (Tilt)"
+      }
+    },
+    {
+      "case_id": "case_019",
+      "base_f1": 0.0,
+      "adapter_f1": 0.8889,
+      "adapter_pred": {
+        "source_id": "icar_cpri_shimla",
+        "crop_id": "CROP_POTATO",
+        "district_id": "HP_SHIMLA",
+        "district_lgd_code": 24,
+        "variety_name": "Kufri Ashoka",
+        "release_year": 1996,
+        "yield_t_per_ha": 27.5,
+        "unit": "t/ha",
+        "page": 2
+      }
+    },
+    {
+      "case_id": "case_020",
+      "base_f1": 0.0,
+      "adapter_f1": 0.8889,
+      "adapter_pred": {
+        "source_id": "icar_cpri_shimla",
+        "crop_id": "CROP_POTATO",
+        "district_id": "HP_SHIMLA",
+        "district_lgd_code": 24,
+        "variety_name": "Kufri Badshah",
+        "release_year": 1979,
+        "yield_t_per_ha": 32.5,
+        "unit": "t/ha",
+        "page": 4
+      }
+    },
+    {
+      "case_id": "case_021",
+      "base_f1": 0.0,
+      "adapter_f1": 1.0,
+      "adapter_pred": {
+        "source_id": "nsc_india_seeds",
+        "crop_id": "CROP_WHEAT",
+        "district_id": "HP_SOLAN",
+        "district_lgd_code": 25,
+        "variety_name": "HS-562",
+        "seed_class": "Certified",
+        "available_quantity_qtl": 1450.0,
+        "price_per_qtl_inr": 4150.0,
+        "unit": "Qtl"
+      }
+    },
+    {
+      "case_id": "case_022",
+      "base_f1": 0.0,
+      "adapter_f1": 1.0,
+      "adapter_pred": {
+        "source_id": "nsc_india_seeds",
+        "crop_id": "CROP_POTATO",
+        "district_id": "HP_SHIMLA",
+        "district_lgd_code": 24,
+        "variety_name": "Kufri Jyoti",
+        "seed_class": "Certified",
+        "available_quantity_qtl": 2400.0,
+        "price_per_qtl_inr": 3200.0,
+        "unit": "Qtl"
+      }
+    },
+    {
+      "case_id": "case_023",
+      "base_f1": 0.0,
+      "adapter_f1": 1.0,
+      "adapter_pred": {
+        "source_id": "imd_shimla_weather",
+        "district_id": "HP_SHIMLA",
+        "district_lgd_code": 24,
+        "month": "Jan",
+        "max_temp_c": 10.3,
+        "min_temp_c": 2.5,
+        "rainfall_mm": 53.4,
+        "frost_alert": true,
+        "page": 81
+      }
+    },
+    {
+      "case_id": "case_024",
+      "base_f1": 0.0,
+      "adapter_f1": 0.7143,
+      "adapter_pred": {
+        "source_id": "imd_shimla_weather",
+        "district_id": "HP_SHIMLA",
+        "district_lgd_code": 24,
+        "month": "Jul",
+        "parameter": "agro_advisory",
+        "translated_from_hindi": true,
+        "page": 7
+      }
+    }
+  ]
+}

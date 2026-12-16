@@ -1,0 +1,11 @@
+crop,district,year,season,area_ha,production_mt,unit_area,unit_prod,source_note
+Apple,Himachal Pradesh,2021-22,Annual,115020,611900,Ha,MT,NHB Horticulture Statistics at a Glance (HP State Row)
+Apple,Himachal Pradesh,2022-23,Annual,115680,672340,Ha,MT,NHB Horticulture Statistics at a Glance (HP State Row)
+Apple,Himachal Pradesh,2023-24,Annual,116240,510180,Ha,MT,NHB Final Estimates (HP State Row)
+Mango,Himachal Pradesh,2022-23,Annual,42410,48120,Ha,MT,NHB Horticulture Statistics (HP Subtropical Fruit)
+Plum,Himachal Pradesh,2022-23,Annual,8930,19450,Ha,MT,NHB Horticulture Statistics (HP Stone Fruit)
+Pear,Himachal Pradesh,2022-23,Annual,6720,24810,Ha,MT,NHB Horticulture Statistics (HP Pome Fruit)
+Walnut,Himachal Pradesh,2022-23,Annual,4510,3290,Ha,MT,NHB Horticulture Statistics (HP Nuts)
+Potato,Himachal Pradesh,2022-23,Kharif,15100,198400,Ha,MT,NHB Horticulture Statistics (HP Vegetables)
+Tomato,Himachal Pradesh,2022-23,Kharif,11420,512600,Ha,MT,NHB Horticulture Statistics (HP Vegetables)
+Ginger,Himachal Pradesh,2022-23,Kharif,3120,16950,Ha,MT,NHB Horticulture Statistics (HP Spices)

@@ -1,0 +1,17 @@
+{
+  "districts": 13,
+  "crops": 68,
+  "units": 9,
+  "sources": 14,
+  "documents": 41,
+  "extraction_runs": 87,
+  "crop_production": 17764,
+  "trade_exports": 10,
+  "advisories": 27,
+  "variety_registry": 71,
+  "seed_catalogue": 12,
+  "weather": 14,
+  "market_prices": 6,
+  "storage_facilities": 2,
+  "crop_insurance": 2
+}

@@ -1,0 +1,11 @@
+{
+  "case_id": "case_039",
+  "agent": "normalizer_agent",
+  "source_group": "entity_normalization",
+  "language": "en",
+  "source_id": "imd_shimla_weather",
+  "document_id": "doc_imd_shimla",
+  "input_file": "data/corpus/imd/cli_shimla.pdf",
+  "input_snippet": "Normalize pure meteorological Shimla rainfall/temperature normal via Agent E without inventing crop_id='CROP_APPLE'.",
+  "input_sha256": "7b1f3d9b2411b2f3c293305bbb77c38e29eac704ab3337b304a5158512199a49"
+}

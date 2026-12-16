@@ -1,0 +1,11 @@
+{
+  "case_id": "case_006",
+  "agent": "stats_tables_agent",
+  "source_group": "eudyan_xlsx_english",
+  "language": "en",
+  "source_id": "eudyan_hp_stats",
+  "document_id": "doc_eudyan_mushroom_ts",
+  "input_file": "data/corpus/eudyan/data-eudyan-mushroom.xlsx",
+  "input_snippet": "Development of Mushroom in HP | 2023-24 | Production: 21455.50 MT | State Total",
+  "input_sha256": "a4d55b5f2804251f32939fb14f763c42d8b770d6ebeb7a5abd48637b5a46eea4"
+}

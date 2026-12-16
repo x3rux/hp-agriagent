@@ -1,0 +1,11 @@
+{
+  "case_id": "case_041",
+  "agent": "supervisor_agent",
+  "source_group": "hindi_sources",
+  "language": "hi+en",
+  "source_id": "hp_agri_production",
+  "document_id": "doc_hpagri_aar_2024_25",
+  "input_file": "data/corpus/hpagri/AAR-2024-25.pdf",
+  "input_snippet": "Supervisor route secondary manifest document 'doc_hpagri_aar_2024_25' (`AAR-2024-25.pdf`) without colliding with 'doc_hpagri_prod_hi'.",
+  "input_sha256": "166a6ce0edb35f43ef40121f71067b8dff2d3e976b41ff752baab1eeba79da77"
+}

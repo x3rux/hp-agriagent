@@ -1,0 +1,8 @@
+NSC Seed Catalogue | Wheat (गेहूं) | HD-3086 | Certified | Grade A | Qty: 1850.0 Qtl | Price: 4250.0 INR/Qtl | Rabi 2023-24 | Solan
+NSC Seed Catalogue | Wheat (गेहूं) | PBW-550 | Foundation | Grade A | Qty: 920.0 Qtl | Price: 4600.0 INR/Qtl | Rabi 2023-24 | Kangra
+NSC Seed Catalogue | Wheat (गेहूं) | VL-907 | Certified | Grade A | Qty: 1320.0 Qtl | Price: 4100.0 INR/Qtl | Rabi 2023-24 | Solan
+NSC Seed Catalogue | Potato (आलू) | Kufri Himalini | Certified | Grade A | Qty: 1950.0 Qtl | Price: 3450.0 INR/Qtl | Spring 2023-24 | Shimla
+NSC Seed Catalogue | Potato (आलू) | Kufri Girdhari | Foundation | Grade A | Qty: 1100.0 Qtl | Price: 3800.0 INR/Qtl | Spring 2023-24 | Shimla
+NSC Seed Catalogue | Maize (मक्की) | Bajaura Makka | Certified | Grade A | Qty: 780.0 Qtl | Price: 3650.0 INR/Qtl | Kharif 2023-24 | Kullu
+NSC Seed Catalogue | Pea (मटर) | Azad P-1 | Certified | Grade A | Qty: 640.0 Qtl | Price: 7900.0 INR/Qtl | Rabi 2023-24 | Solan
+NSC Seed Catalogue | Barley (जौ) | HBL-113 | Certified | Grade A | Qty: 510.0 Qtl | Price: 3500.0 INR/Qtl | Rabi 2023-24 | Shimla

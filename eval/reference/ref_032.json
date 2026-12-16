@@ -1,0 +1,20 @@
+{
+  "case_id": "case_032",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_routing",
+  "language": "en",
+  "input_sha256": "d71a0ac510c7f95524cc2e169c1616c3eb00ea2a12eef98f145a9a1d5e7f22da",
+  "expected_tool": "advisory_registry_agent",
+  "expected_tool_args": {
+    "source_id": "eudyan_apple_spray"
+  },
+  "expected_trajectory": [
+    "route_classifier",
+    "advisory_registry_agent"
+  ],
+  "reference_fields": {
+    "route": "advisory_registry_agent",
+    "status": "completed",
+    "retry_count": 1
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "case_id": "case_025",
+  "agent": "normalizer_agent",
+  "source_group": "entity_lgd_normalization",
+  "language": "en",
+  "source_id": "eudyan_hp_stats",
+  "document_id": "doc_eudyan_dw_area_ts",
+  "input_file": "schema/gazetteer.py",
+  "input_snippet": "Normalize split/misspelled district 'Kinn-aur' / 'Kinnour' -> HP_KINNAUR with official LGD code 19",
+  "input_sha256": "ed27476b24d99559c40fd3f227b3a98ab460f0b3c9aedd99d97b0a94d9e9c226"
+}

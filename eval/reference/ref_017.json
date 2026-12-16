@@ -1,0 +1,27 @@
+{
+  "case_id": "case_017",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "input_sha256": "2cefe1813768f828943f7db39d9ca96ef36447891af37b9af0e3720e5620fc36",
+  "expected_tool": "beautifulsoup_html_table_parser",
+  "expected_tool_args": {
+    "source_id": "cskhpkv_palampur",
+    "local_path": "data/corpus/cskhpkv/package_of_practices.html"
+  },
+  "expected_trajectory": [
+    "beautifulsoup_html_table_parser",
+    "structured_domain_extractor",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "cskhpkv_palampur",
+    "crop_id": "CROP_TOMATO",
+    "district_id": "HP_SOLAN",
+    "district_lgd_code": 25,
+    "variety_name": "Palam Pride",
+    "release_year": 2008,
+    "yield_t_per_ha": 32.0,
+    "unit": "t/ha"
+  }
+}

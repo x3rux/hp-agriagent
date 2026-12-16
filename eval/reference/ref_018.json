@@ -1,0 +1,25 @@
+{
+  "case_id": "case_018",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "input_sha256": "8698eae72a22820cbeca8cf6138a65a6fcbf3dd47a09477723997a62a78968ff",
+  "expected_tool": "beautifulsoup_html_table_parser",
+  "expected_tool_args": {
+    "source_id": "cskhpkv_palampur",
+    "local_path": "data/corpus/cskhpkv/package_of_practices.html"
+  },
+  "expected_trajectory": [
+    "beautifulsoup_html_table_parser",
+    "structured_domain_extractor",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "cskhpkv_palampur",
+    "crop_id": "CROP_WHEAT",
+    "district_id": "HP_KANGRA",
+    "district_lgd_code": 18,
+    "advisory_type": "package_of_practices",
+    "chemical_name": "Propiconazole 25 EC (Tilt)"
+  }
+}

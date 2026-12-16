@@ -1,0 +1,11 @@
+{
+  "case_id": "case_014",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "source_id": "eudyan_apple_spray",
+  "document_id": "doc_eudyan_apple_spray_2026",
+  "input_file": "data/corpus/eudyan/1699-horti-2026-eng.pdf",
+  "input_snippet": "SPRAY SCHEDULE YEAR 2026 (APPLE) | 2. Pink Bud | Mancozeb 75 WP 600 gm / Hexaconazole 4% + Zineb 68% WP 500 gm per 200 L water | Scab / Powdery Mildew / Core Rot",
+  "input_sha256": "e41f8680a63b960095674f32cf7c6662c3a408d581b353bd6f8a00db99482e0a"
+}

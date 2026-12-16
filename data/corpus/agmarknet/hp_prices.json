@@ -1,0 +1,7 @@
+{
+  "records": [
+    {"district":"Shimla","market_name":"Dhalli","crop":"Apple","variety_grade":"Royal Delicious","arrival_date":"2024-09-12","arrival_qty_mt":42.5,"min_price_inr_per_qtl":6500,"max_price_inr_per_qtl":9200,"modal_price_inr_per_qtl":8100,"year":"2024-25","season":"Annual","raw_cell_text":"Dhalli | Apple | 6500 | 9200 | 8100 | 42.5"},
+    {"district":"Kullu","market_name":"Bhuntar","crop":"Apple","arrival_date":"2024-09-12","arrival_qty_mt":31.2,"min_price_inr_per_qtl":6000,"max_price_inr_per_qtl":8800,"modal_price_inr_per_qtl":7600,"year":"2024-25","season":"Annual","raw_cell_text":"Bhuntar | Apple | 6000 | 8800 | 7600 | 31.2"},
+    {"district":"Kangra","market_name":"Kangra","crop":"Tomato","arrival_date":"2024-09-12","arrival_qty_mt":18.0,"min_price_inr_per_qtl":1800,"max_price_inr_per_qtl":2600,"modal_price_inr_per_qtl":2200,"year":"2024-25","season":"Kharif","raw_cell_text":"Kangra | Tomato | 1800 | 2600 | 2200 | 18.0"}
+  ]
+}

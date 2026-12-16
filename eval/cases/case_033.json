@@ -1,0 +1,11 @@
+{
+  "case_id": "case_033",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_routing",
+  "language": "en",
+  "source_id": "unseen_kullu_advisory_2025",
+  "document_id": "doc_unseen_kullu_2025",
+  "input_file": "eval/held_out_surprise/surprise_kullu_orchard_advisory_2025.html",
+  "input_snippet": "Supervisor route unseen HTML advisory 'eval/held_out_surprise/surprise_kullu_orchard_advisory_2025.html' -> advisory_registry_agent",
+  "input_sha256": "29edaa46042bb6475578f4721494ecdc6ee2fbabae19ce4176b9484b98ba8dfd"
+}

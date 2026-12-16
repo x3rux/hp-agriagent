@@ -1,0 +1,131 @@
+[
+  {
+    "unit_id": "HA",
+    "symbol": "ha",
+    "dimension": "area",
+    "to_base_multiplier": 1.0,
+    "base_unit": "ha",
+    "aliases": [
+      "ha",
+      "hect",
+      "hect.",
+      "hectare",
+      "hectares",
+      "हेक्टेयर",
+      "हैक्टेयर",
+      "हे."
+    ]
+  },
+  {
+    "unit_id": "THOUSAND_HA",
+    "symbol": "'000 ha",
+    "dimension": "area",
+    "to_base_multiplier": 1000.0,
+    "base_unit": "ha",
+    "aliases": [
+      "000 ha",
+      "'000 ha",
+      "thousand ha",
+      "thousand hectares",
+      "हजार हेक्टेयर",
+      "000 हेक्टेयर",
+      "000 हैक्टेयर",
+      "हजार हे."
+    ]
+  },
+  {
+    "unit_id": "MT",
+    "symbol": "MT",
+    "dimension": "mass",
+    "to_base_multiplier": 1.0,
+    "base_unit": "MT",
+    "aliases": [
+      "mt",
+      "m.t.",
+      "metric ton",
+      "metric tonnes",
+      "tonnes",
+      "tons",
+      "मीट्रिक टन",
+      "टन"
+    ]
+  },
+  {
+    "unit_id": "THOUSAND_MT",
+    "symbol": "'000 MT",
+    "dimension": "mass",
+    "to_base_multiplier": 1000.0,
+    "base_unit": "MT",
+    "aliases": [
+      "000 mt",
+      "'000 mt",
+      "thousand mt",
+      "thousand tonnes",
+      "हजार मीट्रिक टन",
+      "हजार टन",
+      "000 मीट्रिक टन"
+    ]
+  },
+  {
+    "unit_id": "QUINTAL",
+    "symbol": "Qtl",
+    "dimension": "mass",
+    "to_base_multiplier": 0.1,
+    "base_unit": "MT",
+    "aliases": [
+      "qtl",
+      "quintal",
+      "quintals",
+      "क्विंटल"
+    ]
+  },
+  {
+    "unit_id": "MT_PER_HA",
+    "symbol": "MT/ha",
+    "dimension": "yield",
+    "to_base_multiplier": 1.0,
+    "base_unit": "MT/ha",
+    "aliases": [
+      "mt/ha",
+      "t/ha",
+      "tonnes/ha"
+    ]
+  },
+  {
+    "unit_id": "KG_PER_HA",
+    "symbol": "kg/ha",
+    "dimension": "yield",
+    "to_base_multiplier": 0.001,
+    "base_unit": "MT/ha",
+    "aliases": [
+      "kg/ha",
+      "kgs/ha",
+      "किलोग्राम प्रति हेक्टेयर"
+    ]
+  },
+  {
+    "unit_id": "LAKH_HA",
+    "symbol": "Lakh ha",
+    "dimension": "area",
+    "to_base_multiplier": 100000.0,
+    "base_unit": "ha",
+    "aliases": [
+      "lakh ha",
+      "lakh hectares",
+      "लाख हेक्टेयर"
+    ]
+  },
+  {
+    "unit_id": "LAKH_MT",
+    "symbol": "Lakh MT",
+    "dimension": "mass",
+    "to_base_multiplier": 100000.0,
+    "base_unit": "MT",
+    "aliases": [
+      "lakh mt",
+      "lakh tonnes",
+      "लाख टन",
+      "लाख मीट्रिक टन"
+    ]
+  }
+]

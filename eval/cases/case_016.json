@@ -1,0 +1,11 @@
+{
+  "case_id": "case_016",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "source_id": "cskhpkv_palampur",
+  "document_id": "doc_cskhpkv_pop",
+  "input_file": "data/corpus/cskhpkv/package_of_practices.html",
+  "input_snippet": "CSKHPKV Package of Practices | Wheat | HPW-349 (Him Palam Gehun-1) | Release: 2013 | Yield: 4.5 t/ha | Maturity: 165 days | Yellow & Brown rust resistant",
+  "input_sha256": "3b2e3d4b1dd7078b42557f7173b115a211af70567bbbfaa9b0efc065330732ab"
+}

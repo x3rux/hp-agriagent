@@ -1,0 +1,11 @@
+{
+  "case_id": "case_034",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_fault_recovery",
+  "language": "en",
+  "source_id": "eudyan_apple_spray",
+  "document_id": "doc_eudyan_apple_spray_2026",
+  "input_file": "data/corpus/eudyan/1699-horti-2026-eng.pdf",
+  "input_snippet": "Supervisor live fault injection (fault_inject='timeout'): Attempt 1 fails with TimeoutError -> Retry 1/2 succeeds on Attempt 2",
+  "input_sha256": "712aed9168a4df38418eafc13936ffb7143c5ede948acc7441a6f101afcefe23"
+}

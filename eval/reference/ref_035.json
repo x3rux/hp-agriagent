@@ -1,0 +1,23 @@
+{
+  "case_id": "case_035",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_fault_recovery",
+  "language": "en",
+  "input_sha256": "ca2d8a839b436cda527ecf1c6a6f21af8bff71fa832ce9431f14a31fdcb369e9",
+  "expected_tool": "stats_tables_agent",
+  "expected_tool_args": {
+    "source_id": "eudyan_hp_stats",
+    "fault_inject": "malformed_output"
+  },
+  "expected_trajectory": [
+    "route_classifier",
+    "stats_tables_agent",
+    "stats_tables_agent"
+  ],
+  "reference_fields": {
+    "route": "stats_tables_agent",
+    "status": "completed",
+    "retry_count": 2,
+    "fault_recovered": true
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "case_id": "case_005",
+  "agent": "stats_tables_agent",
+  "source_group": "eudyan_xlsx_english",
+  "language": "en",
+  "source_id": "eudyan_hp_stats",
+  "document_id": "doc_eudyan_dw_area_ts",
+  "input_file": "data/corpus/eudyan/dw-area-1991-to-2025.xlsx",
+  "input_snippet": "District Wise Area 1990-91 to 2024-25 | 2-row header 'Kinn-' + 'aur' -> Kinnaur | Apple 2024-25: 10937 Ha",
+  "input_sha256": "2f4b82f699af099457ccb0d7f22f28b212d79b0bcef633483cb05aeda9266f52"
+}

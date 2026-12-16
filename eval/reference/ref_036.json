@@ -1,0 +1,21 @@
+{
+  "case_id": "case_036",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_fault_recovery",
+  "language": "en",
+  "input_sha256": "f6ad9e69cabdd0436efb392adf55c40a69128cde10b87c7e510c04581bf0e283",
+  "expected_tool": "dynamic_portal_agent",
+  "expected_tool_args": {
+    "source_id": "agmarknet_hp_prices"
+  },
+  "expected_trajectory": [
+    "route_classifier",
+    "dynamic_portal_agent",
+    "escalate_manual_intervention"
+  ],
+  "reference_fields": {
+    "route": "dynamic_portal_agent",
+    "status": "escalated",
+    "manual_required": true
+  }
+}

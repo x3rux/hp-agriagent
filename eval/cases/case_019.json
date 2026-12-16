@@ -1,0 +1,11 @@
+{
+  "case_id": "case_019",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "source_id": "icar_cpri_shimla",
+  "document_id": "doc_icarcpri_varieties",
+  "input_file": "data/corpus/icarcpri/potato_varieties.pdf",
+  "input_snippet": "ICAR-CPRI Bulletin No. 7 | 4. Kufri Ashoka | Year of release: 1996 | Yield: 25-30 t/ha (midpoint 27.5) | Maturity: Early",
+  "input_sha256": "fe1af93d5927a35789f5e633a323ab594ffe3468caaaa8b7e5b8a3ffba50f61d"
+}

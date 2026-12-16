@@ -1,0 +1,11 @@
+{
+  "case_id": "case_020",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "source_id": "icar_cpri_shimla",
+  "document_id": "doc_icarcpri_varieties",
+  "input_file": "data/corpus/icarcpri/potato_varieties.pdf",
+  "input_snippet": "ICAR-CPRI Bulletin No. 7 | 5. Kufri Badshah | Year of release: 1979 | Yield: 30-35 t/ha (midpoint 32.5) | Resistant to late blight, early blight and PVX",
+  "input_sha256": "0051161352e8c158549747c903d85cb03a7079e2b73a467d6e35972670a1b0b7"
+}

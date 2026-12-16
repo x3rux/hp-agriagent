@@ -1,0 +1,11 @@
+{
+  "case_id": "case_018",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "source_id": "cskhpkv_palampur",
+  "document_id": "doc_cskhpkv_pop",
+  "input_file": "data/corpus/cskhpkv/package_of_practices.html",
+  "input_snippet": "CSKHPKV Advisory | Wheat | Tillering to Booting | Yellow Rust | Propiconazole 25 EC (Tilt) @ 0.1% (1 ml/litre water) | Kangra",
+  "input_sha256": "8698eae72a22820cbeca8cf6138a65a6fcbf3dd47a09477723997a62a78968ff"
+}

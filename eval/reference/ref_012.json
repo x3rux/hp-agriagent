@@ -1,0 +1,29 @@
+{
+  "case_id": "case_012",
+  "agent": "stats_tables_agent",
+  "source_group": "hindi_sources",
+  "language": "hi+en",
+  "input_sha256": "ba74f9b403675f1a83d70914bb5032595d17e2942ec3f89b8946d8555eb47f23",
+  "expected_tool": "translate_document_ocr",
+  "expected_tool_args": {
+    "path": "data/corpus/hpagri/AAR-2024-25.pdf",
+    "pages": [
+      1,
+      2
+    ]
+  },
+  "expected_trajectory": [
+    "inspect_scanned_pdf",
+    "translate_document_ocr",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "hp_agri_production",
+    "crop_id": "CROP_WHEAT",
+    "district_id": "HP_STATE",
+    "district_lgd_code": 2,
+    "year": "2024-25",
+    "season": "Rabi",
+    "unit": "ha & MT"
+  }
+}

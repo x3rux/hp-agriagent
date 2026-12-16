@@ -1,0 +1,23 @@
+{
+  "case_id": "case_028",
+  "agent": "normalizer_agent",
+  "source_group": "hindi_sources",
+  "language": "hi",
+  "input_sha256": "f9868d59c8b3dccf7e4dad8a7944d25a9896d86eaffca22461f4834d8f66c043",
+  "expected_tool": "normalize_unit",
+  "expected_tool_args": {
+    "raw_unit": "000 हेक्टेयर",
+    "metric": "area"
+  },
+  "expected_trajectory": [
+    "normalize_unit",
+    "validate_and_derive"
+  ],
+  "reference_fields": {
+    "unit": "ha & MT",
+    "area_ha": 267410.0,
+    "production_mt": 725010.0,
+    "yield_mt_per_ha": 2.7112,
+    "derived_yield": true
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "case_id": "case_026",
+  "agent": "normalizer_agent",
+  "source_group": "entity_lgd_normalization",
+  "language": "en",
+  "input_sha256": "bf46621750f0cbd5b9967a21f12fe5a4106ae6061a6816a9c0868888364a8112",
+  "expected_tool": "resolve_district",
+  "expected_tool_args": {
+    "raw_name": "L/Spiti"
+  },
+  "expected_trajectory": [
+    "resolve_district",
+    "get_lgd_code"
+  ],
+  "reference_fields": {
+    "district_id": "HP_LAHAUL_SPITI",
+    "district_name": "Lahaul & Spiti",
+    "district_lgd_code": 21
+  }
+}

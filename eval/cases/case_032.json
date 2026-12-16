@@ -1,0 +1,11 @@
+{
+  "case_id": "case_032",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_routing",
+  "language": "en",
+  "source_id": "eudyan_apple_spray",
+  "document_id": "doc_eudyan_apple_spray_2026",
+  "input_file": "data/corpus/eudyan/1699-horti-2026-eng.pdf",
+  "input_snippet": "Supervisor route known advisory source 'eudyan_apple_spray' -> advisory_registry_agent",
+  "input_sha256": "d71a0ac510c7f95524cc2e169c1616c3eb00ea2a12eef98f145a9a1d5e7f22da"
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_029",
+  "agent": "normalizer_agent",
+  "source_group": "entity_lgd_normalization",
+  "language": "en",
+  "input_sha256": "d8712abe97009a57f40d3516f8d4ae8ec8c9d88c611f29f32ece0e4af05c6861",
+  "expected_tool": "validate_and_derive",
+  "expected_tool_args": {
+    "crop_id": "CROP_MANGO",
+    "district_id": "HP_LAHAUL_SPITI"
+  },
+  "expected_trajectory": [
+    "validate_and_derive"
+  ],
+  "reference_fields": {
+    "crop_id": "CROP_MANGO",
+    "district_id": "HP_LAHAUL_SPITI",
+    "district_lgd_code": 21,
+    "area_ha": null,
+    "production_mt": null,
+    "missing_reason": "not_reported_in_source",
+    "validation_status": "valid"
+  }
+}

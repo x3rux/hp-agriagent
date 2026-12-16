@@ -1,0 +1,11 @@
+{
+  "case_id": "case_042",
+  "agent": "supervisor_agent",
+  "source_group": "hindi_sources",
+  "language": "hi",
+  "source_id": "imd_shimla_weather",
+  "document_id": "doc_imd_shimla_hi",
+  "input_file": "data/corpus/imd/Agro-Advisory-Service-Bulletin-Hindi.pdf",
+  "input_snippet": "Supervisor route secondary Hindi manifest document 'doc_imd_shimla_hi' (`Agro-Advisory-Service-Bulletin-Hindi.pdf`) to advisory_registry_agent.",
+  "input_sha256": "2c62a7a95da87df85205c954da06da9b6d4fb035e9ff4bc77f8efdfcc7959de6"
+}

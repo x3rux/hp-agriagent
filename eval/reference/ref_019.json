@@ -1,0 +1,28 @@
+{
+  "case_id": "case_019",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "input_sha256": "fe1af93d5927a35789f5e633a323ab594ffe3468caaaa8b7e5b8a3ffba50f61d",
+  "expected_tool": "pymupdf+rapidocr_hybrid",
+  "expected_tool_args": {
+    "source_id": "icar_cpri_shimla",
+    "local_path": "data/corpus/icarcpri/potato_varieties.pdf"
+  },
+  "expected_trajectory": [
+    "pymupdf+rapidocr_hybrid",
+    "structured_domain_extractor",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "icar_cpri_shimla",
+    "crop_id": "CROP_POTATO",
+    "district_id": "HP_SHIMLA",
+    "district_lgd_code": 24,
+    "variety_name": "Kufri Ashoka",
+    "release_year": 1996,
+    "yield_t_per_ha": 27.5,
+    "unit": "t/ha",
+    "page": 7
+  }
+}

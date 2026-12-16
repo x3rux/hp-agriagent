@@ -1,0 +1,23 @@
+{
+  "case_id": "case_044",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_routing",
+  "language": "en",
+  "input_sha256": "73c91a2ce249872b1c0311f025ae469042cc3bf21c8de22aea9dafba66367486",
+  "expected_tool": "advisory_registry_agent",
+  "expected_tool_args": {
+    "url": "data/corpus/missing_spray_404.pdf"
+  },
+  "expected_trajectory": [
+    "route_classifier",
+    "advisory_registry_agent",
+    "advisory_registry_agent",
+    "escalate_manual_intervention"
+  ],
+  "reference_fields": {
+    "route": "advisory_registry_agent",
+    "status": "escalated",
+    "retry_count": 2,
+    "manual_required": true
+  }
+}

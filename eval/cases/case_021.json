@@ -1,0 +1,11 @@
+{
+  "case_id": "case_021",
+  "agent": "advisory_registry_agent",
+  "source_group": "hindi_sources",
+  "language": "en+hi",
+  "source_id": "nsc_india_seeds",
+  "document_id": "doc_nsc_seed_cat",
+  "input_file": "data/corpus/nsc/nsc_hp_seed_catalogue_2024_25.html",
+  "input_snippet": "NSC Seed Catalogue | Wheat (गेहूं) | HS-562 | Certified | Grade A | Qty: 1450.0 Qtl | Price: 4150.0 INR/Qtl | Rabi 2024-25 | Solan",
+  "input_sha256": "a20535745c5eae9cc3191d83ffd30e18baf371f158186bc76cc4f05211c75f45"
+}

@@ -1,0 +1,11 @@
+{
+  "case_id": "case_001",
+  "agent": "stats_tables_agent",
+  "source_group": "eudyan_pdf_english",
+  "language": "en",
+  "source_id": "eudyan_hp_stats",
+  "document_id": "doc_eudyan_area_2024_25",
+  "input_file": "data/corpus/eudyan/area-2024-25.pdf",
+  "input_snippet": "District Wise Area Under Different Fruits in H.P. (2024-25) | Apple | Shimla: 42468 Ha | Kullu: 27435 Ha | Kinnaur: 10937 Ha",
+  "input_sha256": "ce6730a24bfaaadb8e427fc8a6e2f7b4a6d379bd7adcb37360e0b307bc6ad354"
+}

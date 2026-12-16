@@ -1,0 +1,11 @@
+{
+  "case_id": "case_027",
+  "agent": "normalizer_agent",
+  "source_group": "hindi_sources",
+  "language": "hi",
+  "source_id": "hp_agri_production",
+  "document_id": "doc_hpagri_prod_hi",
+  "input_file": "schema/gazetteer.py",
+  "input_snippet": "Normalize Devanagari district 'कांगड़ा' and crop 'मक्की' -> HP_KANGRA (LGD 18) and CROP_MAIZE (Kharif)",
+  "input_sha256": "f04c4b30f0a6e08cfa9156235209692cd655fdf27a9adc4c316bfcf07703b813"
+}

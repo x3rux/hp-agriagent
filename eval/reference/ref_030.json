@@ -1,0 +1,24 @@
+{
+  "case_id": "case_030",
+  "agent": "normalizer_agent",
+  "source_group": "entity_lgd_normalization",
+  "language": "en",
+  "input_sha256": "49267bc6925eedf1a42a9fc5dc8f992d361c149038727e423f4711e68037607c",
+  "expected_tool": "upsert_records",
+  "expected_tool_args": {
+    "collection_name": "crop_production"
+  },
+  "expected_trajectory": [
+    "validate_and_derive",
+    "upsert_records"
+  ],
+  "reference_fields": {
+    "crop_id": "CROP_APPLE",
+    "district_id": "HP_SHIMLA",
+    "district_lgd_code": 24,
+    "area_ha": 42468.0,
+    "production_mt": 281246.0,
+    "yield_mt_per_ha": 6.6225,
+    "derived_yield": true
+  }
+}

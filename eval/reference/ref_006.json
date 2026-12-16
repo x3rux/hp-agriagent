@@ -1,0 +1,24 @@
+{
+  "case_id": "case_006",
+  "agent": "stats_tables_agent",
+  "source_group": "eudyan_xlsx_english",
+  "language": "en",
+  "input_sha256": "a4d55b5f2804251f32939fb14f763c42d8b770d6ebeb7a5abd48637b5a46eea4",
+  "expected_tool": "extract_eudyan_mushroom_xlsx",
+  "expected_tool_args": {
+    "path": "data/corpus/eudyan/data-eudyan-mushroom.xlsx"
+  },
+  "expected_trajectory": [
+    "extract_eudyan_mushroom_xlsx",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "eudyan_hp_stats",
+    "crop_id": "CROP_MUSHROOM",
+    "district_id": "HP_STATE",
+    "district_lgd_code": 2,
+    "year": "2023-24",
+    "season": "Annual",
+    "unit": "MT"
+  }
+}

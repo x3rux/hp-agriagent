@@ -1,0 +1,12 @@
+CSKHPKV Package of Practices | Wheat | HPW-236 | Release: 2007 | Yield: 3.8 t/ha | Maturity: 162 days | Rust tolerant
+CSKHPKV Package of Practices | Wheat | VL Gehun-829 | Release: 2003 | Yield: 4.1 t/ha | Maturity: 168 days | Rainfed hills
+CSKHPKV Package of Practices | Wheat | HS-490 (Pusa Baker) | Release: 2009 | Yield: 4.3 t/ha | Maturity: 158 days |Kangra
+CSKHPKV Package of Practices | Tomato | Solan Lalima | Release: 1999 | Yield: 29.5 t/ha | Mid hills | Solan
+CSKHPKV Package of Practices | Tomato | Palam Pink | Release: 2011 | Yield: 30.5 t/ha | Bacterial wilt tolerant | Solan
+CSKHPKV Package of Practices | Maize | Giriraj Composite | Release: 2005 | Yield: 4.8 t/ha | Kharif | Mandi
+CSKHPKV Package of Practices | Pea | Palam Priya | Release: 2006 | Yield: 11.2 t/ha | Powdery mildew resistant | Kullu
+CSKHPKV Advisory | Wheat | Booting to Heading | Brown Rust | Tebuconazole 25.9 EC (Folicur) @ 0.1% (1 ml/litre water) | Kangra
+CSKHPKV Advisory | Wheat | Seed Treatment | Loose Smut | Carboxin 75 WP (Vitavax) @ 2.5 g/kg seed | Kangra
+CSKHPKV Advisory | Tomato | Fruiting | Late Blight | Metalaxyl + Mancozeb (Ridomil MZ) @ 0.25% | Solan
+CSKHPKV Advisory | Maize | Knee-High Stage | Stem Borer | Imidacloprid 17.8 SL (Confidor) @ 0.5 ml/L | Kangra
+CSKHPKV Advisory | Pea | Pod Formation | Powdery Mildew | Azoxystrobin 23 SC (Amistar) @ 1 ml/litre water | Solan

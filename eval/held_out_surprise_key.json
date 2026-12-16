@@ -1,0 +1,67 @@
+[
+  {
+    "surprise_id": "surprise_001",
+    "input_file": "eval/held_out_surprise/surprise_solan_fruit_summary_2023_24.pdf",
+    "sha256": "9619e3d50b726aa0f69304ccc93ca78904900d78e8d1a7f1c2b30ad7561a66e5",
+    "expected_route": "stats_tables_agent",
+    "target_collection": "crop_production",
+    "query_filter": {
+      "crop_id": "CROP_PERSIMMON",
+      "district_id": "HP_SOLAN",
+      "time.year": "2023-24"
+    },
+    "reference_fields": {
+      "crop_id": "CROP_PERSIMMON",
+      "crop_name": "Persimmon",
+      "district_id": "HP_SOLAN",
+      "district_lgd_code": 25,
+      "year": "2023-24",
+      "area_ha": 44.25,
+      "production_mt": 132.75,
+      "unit": "ha & MT"
+    }
+  },
+  {
+    "surprise_id": "surprise_002",
+    "input_file": "eval/held_out_surprise/surprise_kullu_orchard_advisory_2025.html",
+    "sha256": "0f5db64ff5ab94344b19b3a4c32617d05df96ca3d3f42632ada0515f868c543e",
+    "expected_route": "advisory_registry_agent",
+    "target_collection": "variety_registry",
+    "query_filter": {
+      "variety_name": "Palam Triloki",
+      "district_id": "HP_KULLU"
+    },
+    "reference_fields": {
+      "crop_id": "CROP_PEA",
+      "district_id": "HP_KULLU",
+      "district_lgd_code": 20,
+      "variety_name": "Palam Triloki",
+      "release_year": 2014,
+      "yield_t_per_ha": 12.4,
+      "maturity_days": 115,
+      "unit": "t/ha"
+    }
+  },
+  {
+    "surprise_id": "surprise_003",
+    "input_file": "eval/held_out_surprise/surprise_chamba_spice_stats_2023_24.csv",
+    "sha256": "7301ad2155dbd4d19da7befcbbfea8e6d886c3d46db8986b739d029fc08b46dd",
+    "expected_route": "stats_tables_agent",
+    "target_collection": "crop_production",
+    "query_filter": {
+      "crop_id": "CROP_GINGER",
+      "district_id": "HP_CHAMBA",
+      "time.year": "2023-24"
+    },
+    "reference_fields": {
+      "crop_id": "CROP_GINGER",
+      "crop_name": "Ginger",
+      "district_id": "HP_CHAMBA",
+      "district_lgd_code": 16,
+      "year": "2023-24",
+      "season": "Kharif",
+      "area_ha": 185.4,
+      "production_mt": 1420.8
+    }
+  }
+]

@@ -1,0 +1,11 @@
+{
+  "case_id": "case_036",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_fault_recovery",
+  "language": "en",
+  "source_id": "agmarknet_hp_prices",
+  "document_id": "doc_agmarknet_hp",
+  "input_file": "data/manifest.csv",
+  "input_snippet": "Supervisor route pending Phase 3 dynamic source 'agmarknet_hp_prices' -> escalates cleanly to fallback_node (manual_required)",
+  "input_sha256": "f6ad9e69cabdd0436efb392adf55c40a69128cde10b87c7e510c04581bf0e283"
+}

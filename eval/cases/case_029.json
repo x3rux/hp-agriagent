@@ -1,0 +1,11 @@
+{
+  "case_id": "case_029",
+  "agent": "normalizer_agent",
+  "source_group": "entity_lgd_normalization",
+  "language": "en",
+  "source_id": "eudyan_hp_stats",
+  "document_id": "doc_eudyan_area_2024_25",
+  "input_file": "schema/models.py",
+  "input_snippet": "Missing value handling: Lahaul & Spiti Mango area=None, production=None -> null preserved with missing_reason='not_reported_in_source'",
+  "input_sha256": "d8712abe97009a57f40d3516f8d4ae8ec8c9d88c611f29f32ece0e4af05c6861"
+}

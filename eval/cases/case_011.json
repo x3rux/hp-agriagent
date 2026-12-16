@@ -1,0 +1,11 @@
+{
+  "case_id": "case_011",
+  "agent": "stats_tables_agent",
+  "source_group": "hindi_sources",
+  "language": "hi",
+  "source_id": "hp_agri_production",
+  "document_id": "doc_hpagri_prod_hi",
+  "input_file": "data/corpus/hpagri/production_hi.html",
+  "input_snippet": "3. तिलहन (Oilseeds) | वर्ष 2020-21 | क्षेत्र: 10.894 (खरीफ 2.482 + रबी 8.412) '000 Ha -> Annual 10894.0 ha",
+  "input_sha256": "dfaef44d4d2623f7a592768b8857bb23ed056bc77dcd7030eb03916ecf217bee"
+}

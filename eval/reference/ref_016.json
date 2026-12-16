@@ -1,0 +1,27 @@
+{
+  "case_id": "case_016",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "input_sha256": "3b2e3d4b1dd7078b42557f7173b115a211af70567bbbfaa9b0efc065330732ab",
+  "expected_tool": "beautifulsoup_html_table_parser",
+  "expected_tool_args": {
+    "source_id": "cskhpkv_palampur",
+    "local_path": "data/corpus/cskhpkv/package_of_practices.html"
+  },
+  "expected_trajectory": [
+    "beautifulsoup_html_table_parser",
+    "structured_domain_extractor",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "cskhpkv_palampur",
+    "crop_id": "CROP_WHEAT",
+    "district_id": "HP_KANGRA",
+    "district_lgd_code": 18,
+    "variety_name": "HPW-349 (Him Palam Gehun-1)",
+    "release_year": 2013,
+    "yield_t_per_ha": 4.5,
+    "unit": "t/ha"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "case_id": "case_037",
+  "agent": "normalizer_agent",
+  "source_group": "entity_normalization",
+  "language": "en",
+  "input_sha256": "f795a7244f38958f4e1e387c5fbb9f236750033366d10e0a6a2362212e68ae35",
+  "expected_tool": "resolve_crop",
+  "expected_tool_args": {
+    "raw_crop_1": "Persimmon",
+    "raw_crop_2": "Pecannut",
+    "raw_district": "Kullu"
+  },
+  "expected_trajectory": [
+    "resolve_crop",
+    "resolve_district",
+    "get_lgd_code"
+  ],
+  "reference_fields": {
+    "crop_id": "CROP_PERSIMMON",
+    "secondary_crop_id": "CROP_PECAN_NUT",
+    "district_id": "HP_KULLU",
+    "district_lgd_code": 20
+  }
+}

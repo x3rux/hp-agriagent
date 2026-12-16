@@ -1,0 +1,979 @@
+[
+  {
+    "crop_id": "CROP_APPLE",
+    "name_en": "Apple",
+    "name_hi": "सेब",
+    "category": "Horticulture (Temperate Fruit)",
+    "default_season": "Annual",
+    "is_focus_crop": true,
+    "aliases": [
+      "apple",
+      "apples",
+      "सेब",
+      "सेि",
+      "seb"
+    ]
+  },
+  {
+    "crop_id": "CROP_POTATO",
+    "name_en": "Potato",
+    "name_hi": "आलू",
+    "category": "Field Crop / Vegetable",
+    "default_season": "Kharif",
+    "is_focus_crop": true,
+    "aliases": [
+      "potato",
+      "potatoes",
+      "seed potato",
+      "आलू",
+      "aaloo",
+      "alu"
+    ]
+  },
+  {
+    "crop_id": "CROP_WHEAT",
+    "name_en": "Wheat",
+    "name_hi": "गेहूं",
+    "category": "Field Crop (Rabi)",
+    "default_season": "Rabi",
+    "is_focus_crop": true,
+    "aliases": [
+      "wheat",
+      "गेहूं",
+      "गेहूँ",
+      "gehun",
+      "gehu"
+    ]
+  },
+  {
+    "crop_id": "CROP_MAIZE",
+    "name_en": "Maize",
+    "name_hi": "मक्की",
+    "category": "Field Crop (Kharif)",
+    "default_season": "Kharif",
+    "is_focus_crop": true,
+    "aliases": [
+      "maize",
+      "corn",
+      "मक्की",
+      "मक्का",
+      "makki",
+      "makka"
+    ]
+  },
+  {
+    "crop_id": "CROP_PADDY",
+    "name_en": "Paddy (Rice)",
+    "name_hi": "धान",
+    "category": "Field Crop (Kharif)",
+    "default_season": "Kharif",
+    "is_focus_crop": true,
+    "aliases": [
+      "paddy",
+      "rice",
+      "paddy (rice)",
+      "धान",
+      "चावल",
+      "dhan",
+      "chawal"
+    ]
+  },
+  {
+    "crop_id": "CROP_TOMATO",
+    "name_en": "Tomato",
+    "name_hi": "टमाटर",
+    "category": "Vegetable (Kharif)",
+    "default_season": "Kharif",
+    "is_focus_crop": true,
+    "aliases": [
+      "tomato",
+      "tomatoes",
+      "टमाटर",
+      "tamatar"
+    ]
+  },
+  {
+    "crop_id": "CROP_GINGER",
+    "name_en": "Ginger",
+    "name_hi": "अदरक",
+    "category": "Spice / Cash Crop",
+    "default_season": "Kharif",
+    "is_focus_crop": true,
+    "aliases": [
+      "ginger",
+      "green ginger",
+      "अदरक",
+      "अदरक हरा",
+      "adrak"
+    ]
+  },
+  {
+    "crop_id": "CROP_WALNUT",
+    "name_en": "Walnut",
+    "name_hi": "अखरोट",
+    "category": "Horticulture (Nut)",
+    "default_season": "Annual",
+    "is_focus_crop": true,
+    "aliases": [
+      "walnut",
+      "walnuts",
+      "dry walnut",
+      "अखरोट",
+      "akhrot"
+    ]
+  },
+  {
+    "crop_id": "CROP_PLUM",
+    "name_en": "Plum",
+    "name_hi": "प्लम",
+    "category": "Horticulture (Stone Fruit)",
+    "default_season": "Annual",
+    "is_focus_crop": true,
+    "aliases": [
+      "plum",
+      "plums",
+      "प्लम",
+      "आलूबुखारा",
+      "alubukhara"
+    ]
+  },
+  {
+    "crop_id": "CROP_PEAR",
+    "name_en": "Pear",
+    "name_hi": "नाशपाती",
+    "category": "Horticulture (Pome Fruit)",
+    "default_season": "Annual",
+    "is_focus_crop": true,
+    "aliases": [
+      "pear",
+      "pears",
+      "नाशपाती",
+      "नािपािी",
+      "nashpati"
+    ]
+  },
+  {
+    "crop_id": "CROP_MANGO",
+    "name_en": "Mango",
+    "name_hi": "आम",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": true,
+    "aliases": [
+      "mango",
+      "mangoes",
+      "आम",
+      "aam"
+    ]
+  },
+  {
+    "crop_id": "CROP_MUSHROOM",
+    "name_en": "Mushroom",
+    "name_hi": "मशरूम (खुम्ब)",
+    "category": "Horticulture (Specialty)",
+    "default_season": "Annual",
+    "is_focus_crop": true,
+    "aliases": [
+      "mushroom",
+      "mushrooms",
+      "button mushroom",
+      "मशरूम",
+      "खुम्ब",
+      "khumb"
+    ]
+  },
+  {
+    "crop_id": "CROP_BARLEY",
+    "name_en": "Barley",
+    "name_hi": "जौ",
+    "category": "Field Crop (Rabi)",
+    "default_season": "Rabi",
+    "is_focus_crop": false,
+    "aliases": [
+      "barley",
+      "जौ",
+      "jau"
+    ]
+  },
+  {
+    "crop_id": "CROP_PULSES",
+    "name_en": "Pulses (Dalhan)",
+    "name_hi": "दलहन",
+    "category": "Field Crop (Group)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "pulses",
+      "total pulses",
+      "दलहन",
+      "दालें",
+      "दाले",
+      "दालें {खरीफ}",
+      "दालें {रबी}",
+      "दालें (खरीफ)",
+      "दालें (रबी)",
+      "dalhan"
+    ]
+  },
+  {
+    "crop_id": "CROP_OILSEEDS",
+    "name_en": "Oilseeds (Tilhan)",
+    "name_hi": "तिलहन",
+    "category": "Field Crop (Group)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "oilseeds",
+      "oil seeds",
+      "total oilseeds",
+      "तिलहन",
+      "tilhan"
+    ]
+  },
+  {
+    "crop_id": "CROP_VEGETABLES",
+    "name_en": "Vegetables (Sabziyan)",
+    "name_hi": "सब्जियां",
+    "category": "Vegetable (Group)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "vegetables",
+      "other vegetables",
+      "सब्जियां",
+      "सब्जियाँ",
+      "सबच्जिया",
+      "सबजियां",
+      "सब्जी",
+      "sabzi"
+    ]
+  },
+  {
+    "crop_id": "CROP_FOODGRAINS",
+    "name_en": "Total Foodgrains",
+    "name_hi": "कुल खाद्यान्न",
+    "category": "Field Crop (Group)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "foodgrains",
+      "total foodgrains",
+      "total cereals",
+      "खाद्यान्न",
+      "कुल खाद्यान्न",
+      "कुल अनाज",
+      "कुल {खरीफ+रबी}",
+      "कुल (खरीफ+रबी)"
+    ]
+  },
+  {
+    "crop_id": "CROP_PEACH",
+    "name_en": "Peach",
+    "name_hi": "आड़ू",
+    "category": "Horticulture (Stone Fruit)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "peach",
+      "peaches",
+      "आड़ू",
+      "aadu"
+    ]
+  },
+  {
+    "crop_id": "CROP_APRICOT",
+    "name_en": "Apricot",
+    "name_hi": "खुमानी",
+    "category": "Horticulture (Stone Fruit)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "apricot",
+      "apricots",
+      "खुमानी",
+      "khumani"
+    ]
+  },
+  {
+    "crop_id": "CROP_CHERRY",
+    "name_en": "Cherry",
+    "name_hi": "चेरी",
+    "category": "Horticulture (Stone Fruit)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "cherry",
+      "cherries",
+      "चेरी"
+    ]
+  },
+  {
+    "crop_id": "CROP_KIWI",
+    "name_en": "Kiwi",
+    "name_hi": "कीवी",
+    "category": "Horticulture (Temperate Fruit)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "kiwi",
+      "kiwi fruit",
+      "kiwifruit",
+      "कीवी"
+    ]
+  },
+  {
+    "crop_id": "CROP_POMEGRANATE",
+    "name_en": "Pomegranate",
+    "name_hi": "अनार",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "pomegranate",
+      "anardana",
+      "अनार",
+      "दाड़ू"
+    ]
+  },
+  {
+    "crop_id": "CROP_ALMOND",
+    "name_en": "Almond",
+    "name_hi": "बादाम",
+    "category": "Horticulture (Nut)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "almond",
+      "almonds",
+      "बादाम"
+    ]
+  },
+  {
+    "crop_id": "CROP_CITRUS_TOTAL",
+    "name_en": "Citrus (All)",
+    "name_hi": "नींबू वर्गीय फल",
+    "category": "Horticulture (Citrus Group)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "citrus",
+      "total citrus",
+      "cirtus",
+      "नींबू वर्गीय फल",
+      "नींबू"
+    ]
+  },
+  {
+    "crop_id": "CROP_ALL_FRUITS",
+    "name_en": "All Fruits (Total Horticulture Fruit)",
+    "name_hi": "कुल फल",
+    "category": "Horticulture (Group)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "all fruits",
+      "total fruits",
+      "grand total",
+      "total",
+      "कुल फल"
+    ]
+  },
+  {
+    "crop_id": "CROP_RAGI",
+    "name_en": "Ragi (Finger Millet)",
+    "name_hi": "रागी",
+    "category": "Field Crop (Millet)",
+    "default_season": "Kharif",
+    "is_focus_crop": false,
+    "aliases": [
+      "ragi",
+      "finger millet",
+      "mandua",
+      "रागी",
+      "मंडुआ"
+    ]
+  },
+  {
+    "crop_id": "CROP_SMALL_MILLETS",
+    "name_en": "Small Millets",
+    "name_hi": "छोटे अनाज",
+    "category": "Field Crop (Millet)",
+    "default_season": "Kharif",
+    "is_focus_crop": false,
+    "aliases": [
+      "small millets",
+      "common millets",
+      "millets",
+      "छोटे अनाज",
+      "छोटे आनाज"
+    ]
+  },
+  {
+    "crop_id": "CROP_GRAM",
+    "name_en": "Gram (Chickpea)",
+    "name_hi": "चना",
+    "category": "Pulse (Rabi)",
+    "default_season": "Rabi",
+    "is_focus_crop": false,
+    "aliases": [
+      "gram",
+      "chickpea",
+      "bengal gram",
+      "चना",
+      "chana"
+    ]
+  },
+  {
+    "crop_id": "CROP_RAJMASH",
+    "name_en": "Rajmash (Kidney Bean)",
+    "name_hi": "राजमाश",
+    "category": "Pulse (Kharif)",
+    "default_season": "Kharif",
+    "is_focus_crop": false,
+    "aliases": [
+      "rajmash",
+      "rajma",
+      "kidney bean",
+      "राजमाश",
+      "राजमा"
+    ]
+  },
+  {
+    "crop_id": "CROP_PEAS",
+    "name_en": "Green Peas",
+    "name_hi": "मटर",
+    "category": "Vegetable",
+    "default_season": "Rabi",
+    "is_focus_crop": false,
+    "aliases": [
+      "peas",
+      "green peas",
+      "garden pea",
+      "pea",
+      "मटर",
+      "matar"
+    ]
+  },
+  {
+    "crop_id": "CROP_GARLIC",
+    "name_en": "Garlic",
+    "name_hi": "लहसुन",
+    "category": "Spice / Vegetable",
+    "default_season": "Rabi",
+    "is_focus_crop": false,
+    "aliases": [
+      "garlic",
+      "लहसुन",
+      "िहसुन",
+      "lahsun"
+    ]
+  },
+  {
+    "crop_id": "CROP_CAULIFLOWER",
+    "name_en": "Cauliflower & Cabbage",
+    "name_hi": "फूलगोभी",
+    "category": "Vegetable",
+    "default_season": "Rabi",
+    "is_focus_crop": false,
+    "aliases": [
+      "cauliflower",
+      "cabbage",
+      "cole crops",
+      "फूलगोभी",
+      "पत्ता गोभी",
+      "फूलगोभी/पत्ता गोभी",
+      "गोभी"
+    ]
+  },
+  {
+    "crop_id": "CROP_MUSTARD",
+    "name_en": "Rapeseed & Mustard",
+    "name_hi": "सरसों",
+    "category": "Oilseed (Rabi)",
+    "default_season": "Rabi",
+    "is_focus_crop": false,
+    "aliases": [
+      "mustard",
+      "rapeseed",
+      "rapeseed & mustard",
+      "sarson",
+      "सरसों",
+      "तोरिया"
+    ]
+  },
+  {
+    "crop_id": "CROP_TOTAL_KHARIF",
+    "name_en": "Total Kharif Foodgrains",
+    "name_hi": "कुल खरीफ",
+    "category": "Field Crop (Group)",
+    "default_season": "Kharif",
+    "is_focus_crop": false,
+    "aliases": [
+      "total kharif",
+      "कुल खरीफ"
+    ]
+  },
+  {
+    "crop_id": "CROP_TOTAL_RABI",
+    "name_en": "Total Rabi Foodgrains",
+    "name_hi": "कुल रबी",
+    "category": "Field Crop (Group)",
+    "default_season": "Rabi",
+    "is_focus_crop": false,
+    "aliases": [
+      "total rabi",
+      "कुल रबी"
+    ]
+  },
+  {
+    "crop_id": "CROP_GREEN_ALMOND",
+    "name_en": "Green Almond",
+    "name_hi": "हरा बादाम",
+    "category": "Horticulture (Nut)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "g. almond",
+      "g.almond",
+      "green almond",
+      "हरा बादाम"
+    ]
+  },
+  {
+    "crop_id": "CROP_PECANNUT",
+    "name_en": "Pecan Nut",
+    "name_hi": "पेकन नट",
+    "category": "Horticulture (Nut)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "pecannut",
+      "pecan nut",
+      "pecan",
+      "पेकन नट"
+    ]
+  },
+  {
+    "crop_id": "CROP_HAZELNUT",
+    "name_en": "Hazelnut",
+    "name_hi": "हेज़लनट",
+    "category": "Horticulture (Nut)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "hazelnut",
+      "hazeulnut",
+      "hazulnut",
+      "hazel nut",
+      "bhotia badam"
+    ]
+  },
+  {
+    "crop_id": "CROP_CHESTNUT",
+    "name_en": "Chestnut",
+    "name_hi": "चेस्टनट",
+    "category": "Horticulture (Nut)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "chestnut",
+      "chest nut",
+      "horse chestnut"
+    ]
+  },
+  {
+    "crop_id": "CROP_PERSIMMON",
+    "name_en": "Persimmon",
+    "name_hi": "जापानी फल",
+    "category": "Horticulture (Temperate Fruit)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "persimmon",
+      "japani phal",
+      "जापानी फल"
+    ]
+  },
+  {
+    "crop_id": "CROP_STRAWBERRY",
+    "name_en": "Strawberry",
+    "name_hi": "स्ट्रॉबेरी",
+    "category": "Horticulture (Berry)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "strawberry",
+      "strawberries",
+      "स्ट्रॉबेरी"
+    ]
+  },
+  {
+    "crop_id": "CROP_OLIVE",
+    "name_en": "Olive",
+    "name_hi": "जैतून",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "olive",
+      "olives",
+      "जैतून"
+    ]
+  },
+  {
+    "crop_id": "CROP_GRAPES",
+    "name_en": "Grapes",
+    "name_hi": "अंगूर",
+    "category": "Horticulture (Vine Fruit)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "grapes",
+      "grape",
+      "अंगूर"
+    ]
+  },
+  {
+    "crop_id": "CROP_LITCHI",
+    "name_en": "Litchi",
+    "name_hi": "लीची",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "litchi",
+      "lychee",
+      "लीची"
+    ]
+  },
+  {
+    "crop_id": "CROP_GUAVA",
+    "name_en": "Guava",
+    "name_hi": "अमरूद",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "guava",
+      "amrood",
+      "अमरूद"
+    ]
+  },
+  {
+    "crop_id": "CROP_AONLA",
+    "name_en": "Aonla (Indian Gooseberry)",
+    "name_hi": "आंवला",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "aonla",
+      "amla",
+      "indian gooseberry",
+      "आंवला"
+    ]
+  },
+  {
+    "crop_id": "CROP_PAPAYA",
+    "name_en": "Papaya",
+    "name_hi": "पपीता",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "papaya",
+      "पपीता"
+    ]
+  },
+  {
+    "crop_id": "CROP_BANANA",
+    "name_en": "Banana",
+    "name_hi": "केला",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "banana",
+      "plantain",
+      "केला"
+    ]
+  },
+  {
+    "crop_id": "CROP_LOQUAT",
+    "name_en": "Loquat",
+    "name_hi": "लोकाट",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "loquat",
+      "लोकाट"
+    ]
+  },
+  {
+    "crop_id": "CROP_BER",
+    "name_en": "Ber (Indian Jujube)",
+    "name_hi": "बेर",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "ber",
+      "jujube",
+      "बेर"
+    ]
+  },
+  {
+    "crop_id": "CROP_FIG",
+    "name_en": "Fig",
+    "name_hi": "अंजीर",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "fig",
+      "anjeer",
+      "अंजीर"
+    ]
+  },
+  {
+    "crop_id": "CROP_JACKFRUIT",
+    "name_en": "Jackfruit",
+    "name_hi": "कटहल",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "jackfruit",
+      "jack fruit",
+      "kathal",
+      "कटहल"
+    ]
+  },
+  {
+    "crop_id": "CROP_SAPOTA",
+    "name_en": "Sapota (Chikoo)",
+    "name_hi": "चीकू",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "sapota",
+      "spota",
+      "chikoo",
+      "चीकू"
+    ]
+  },
+  {
+    "crop_id": "CROP_BAEL",
+    "name_en": "Bael",
+    "name_hi": "बेल",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "bael",
+      "beal",
+      "wood apple",
+      "बेल"
+    ]
+  },
+  {
+    "crop_id": "CROP_JAMUN",
+    "name_en": "Jamun",
+    "name_hi": "जामुन",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "jamun",
+      "java plum",
+      "जामुन"
+    ]
+  },
+  {
+    "crop_id": "CROP_KARONDA",
+    "name_en": "Karonda",
+    "name_hi": "करौंदा",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "karonda",
+      "करौंदा"
+    ]
+  },
+  {
+    "crop_id": "CROP_HARAD",
+    "name_en": "Harad (Myrobalan)",
+    "name_hi": "हरड़",
+    "category": "Horticulture (Medicinal Fruit)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "harad",
+      "harar",
+      "हरड़"
+    ]
+  },
+  {
+    "crop_id": "CROP_BAHERHA",
+    "name_en": "Baherha (Beleric)",
+    "name_hi": "बहेड़ा",
+    "category": "Horticulture (Medicinal Fruit)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "baherha",
+      "bahera",
+      "बहेड़ा"
+    ]
+  },
+  {
+    "crop_id": "CROP_DEON",
+    "name_en": "Deon (Artocarpus lakoocha)",
+    "name_hi": "देयों",
+    "category": "Horticulture (Subtropical)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "deon",
+      "dheu",
+      "lakoocha",
+      "देयों"
+    ]
+  },
+  {
+    "crop_id": "CROP_ORANGE_KINNOW",
+    "name_en": "Orange / Kinnow",
+    "name_hi": "संतरा / किन्नू",
+    "category": "Horticulture (Citrus)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "orange/kinnow",
+      "orange / kinnow",
+      "kinnow",
+      "orange",
+      "mandarin",
+      "संतरा",
+      "किन्नू"
+    ]
+  },
+  {
+    "crop_id": "CROP_MALTA",
+    "name_en": "Malta / Mosambi (Sweet Orange)",
+    "name_hi": "माल्टा / मौसम्बी",
+    "category": "Horticulture (Citrus)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "malta/mausammi",
+      "malta/musambi",
+      "malta / mosambi",
+      "malta",
+      "mosambi",
+      "sweet orange",
+      "माल्टा",
+      "मौसम्बी"
+    ]
+  },
+  {
+    "crop_id": "CROP_KAGZI_LIME",
+    "name_en": "Kagzi Lime",
+    "name_hi": "कागजी नींबू",
+    "category": "Horticulture (Citrus)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "kagzi lime",
+      "b./k. lime",
+      "b/k lime",
+      "lime",
+      "lemon",
+      "कागजी नींबू"
+    ]
+  },
+  {
+    "crop_id": "CROP_GALGAL",
+    "name_en": "Galgal (Hill Lemon)",
+    "name_hi": "गलगल",
+    "category": "Horticulture (Citrus)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "galgal",
+      "hill lemon",
+      "गलगल"
+    ]
+  },
+  {
+    "crop_id": "CROP_GRAPEFRUIT",
+    "name_en": "Grapefruit",
+    "name_hi": "चकोतरा",
+    "category": "Horticulture (Citrus)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "grape fruit",
+      "grapefruit",
+      "pomelo",
+      "चकोतरा"
+    ]
+  },
+  {
+    "crop_id": "CROP_OTHER_TEMPERATE_FRUITS",
+    "name_en": "Other Temperate Fruits (OTF)",
+    "name_hi": "अन्य शीतोष्ण फल",
+    "category": "Horticulture (Group)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "otf",
+      "other temperate fruits",
+      "total temperate fruits"
+    ]
+  },
+  {
+    "crop_id": "CROP_NUTS_AND_DRY_FRUITS",
+    "name_en": "Nuts & Dry Fruits",
+    "name_hi": "मेवे एवं सूखे फल",
+    "category": "Horticulture (Group)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "n&d",
+      "nuts & dry",
+      "nuts and dry fruits",
+      "total nuts & dry fruits"
+    ]
+  },
+  {
+    "crop_id": "CROP_OTHER_SUBTROPICAL_FRUITS",
+    "name_en": "Other Sub-Tropical Fruits (OSTF)",
+    "name_hi": "अन्य उपोष्ण फल",
+    "category": "Horticulture (Group)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "ostf",
+      "other sub-tropical fruits",
+      "other subtropical fruits",
+      "total sub-tropical fruits"
+    ]
+  },
+  {
+    "crop_id": "CROP_OTHER_FRUITS",
+    "name_en": "Other Fruits",
+    "name_hi": "अन्य फल",
+    "category": "Horticulture (Group)",
+    "default_season": "Annual",
+    "is_focus_crop": false,
+    "aliases": [
+      "other fruit",
+      "other fruits",
+      "misc fruits",
+      "अन्य फल"
+    ]
+  }
+]

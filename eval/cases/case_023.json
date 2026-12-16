@@ -1,0 +1,11 @@
+{
+  "case_id": "case_023",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "source_id": "imd_shimla_weather",
+  "document_id": "doc_imd_shimla",
+  "input_file": "data/corpus/imd/cli_shimla.pdf",
+  "input_snippet": "IMD Shimla Table 1 & Table 3 (p. 81-82) | January: Mean Max Temp 10.3°C, Mean Min Temp 2.5°C, Monthly Total Rainfall 53.4 mm, Frost Alert: True",
+  "input_sha256": "041c7b5736cfff4ea551d90c9dbad9d9d34474a45d251dbbba2663769134e5f7"
+}

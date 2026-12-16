@@ -1,0 +1,23 @@
+{
+  "case_id": "case_027",
+  "agent": "normalizer_agent",
+  "source_group": "hindi_sources",
+  "language": "hi",
+  "input_sha256": "f04c4b30f0a6e08cfa9156235209692cd655fdf27a9adc4c316bfcf07703b813",
+  "expected_tool": "resolve_crop",
+  "expected_tool_args": {
+    "raw_name": "मक्की"
+  },
+  "expected_trajectory": [
+    "resolve_district",
+    "resolve_crop",
+    "get_lgd_code"
+  ],
+  "reference_fields": {
+    "district_id": "HP_KANGRA",
+    "district_lgd_code": 18,
+    "crop_id": "CROP_MAIZE",
+    "crop_name": "Maize",
+    "season": "Kharif"
+  }
+}

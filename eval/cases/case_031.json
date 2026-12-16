@@ -1,0 +1,11 @@
+{
+  "case_id": "case_031",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_routing",
+  "language": "en",
+  "source_id": "eudyan_hp_stats",
+  "document_id": "doc_eudyan_area_2024_25",
+  "input_file": "data/corpus/eudyan/area-2024-25.pdf",
+  "input_snippet": "Supervisor route known statistical source 'eudyan_hp_stats' -> stats_tables_agent",
+  "input_sha256": "1bd10a4d8670700d9718fefa355265503780671b0683ceec30df9506e321d0eb"
+}

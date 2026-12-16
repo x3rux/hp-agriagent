@@ -1,0 +1,21 @@
+{
+  "case_id": "case_033",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_routing",
+  "language": "en",
+  "input_sha256": "29edaa46042bb6475578f4721494ecdc6ee2fbabae19ce4176b9484b98ba8dfd",
+  "expected_tool": "advisory_registry_agent",
+  "expected_tool_args": {
+    "url": "eval/held_out_surprise/surprise_kullu_orchard_advisory_2025.html"
+  },
+  "expected_trajectory": [
+    "route_classifier",
+    "advisory_registry_agent"
+  ],
+  "reference_fields": {
+    "modality": "html_advisory",
+    "domain": "advisory_registry",
+    "route": "advisory_registry_agent",
+    "status": "completed"
+  }
+}

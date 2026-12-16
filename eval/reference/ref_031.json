@@ -1,0 +1,20 @@
+{
+  "case_id": "case_031",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_routing",
+  "language": "en",
+  "input_sha256": "1bd10a4d8670700d9718fefa355265503780671b0683ceec30df9506e321d0eb",
+  "expected_tool": "stats_tables_agent",
+  "expected_tool_args": {
+    "source_id": "eudyan_hp_stats"
+  },
+  "expected_trajectory": [
+    "route_classifier",
+    "stats_tables_agent"
+  ],
+  "reference_fields": {
+    "route": "stats_tables_agent",
+    "status": "completed",
+    "retry_count": 1
+  }
+}

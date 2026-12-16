@@ -1,0 +1,11 @@
+{
+  "case_id": "case_028",
+  "agent": "normalizer_agent",
+  "source_group": "hindi_sources",
+  "language": "hi",
+  "source_id": "hp_agri_production",
+  "document_id": "doc_hpagri_prod_hi",
+  "input_file": "schema/gazetteer.py",
+  "input_snippet": "Normalize Hindi unit '000 हेक्टेयर' (area=267.41) and '000 मीट्रिक टन' (prod=725.01) -> 267410.0 ha, 725010.0 MT, derived_yield=2.7112 MT/ha",
+  "input_sha256": "f9868d59c8b3dccf7e4dad8a7944d25a9896d86eaffca22461f4834d8f66c043"
+}

@@ -1,0 +1,27 @@
+{
+  "case_id": "case_003",
+  "agent": "stats_tables_agent",
+  "source_group": "eudyan_pdf_english",
+  "language": "en",
+  "input_sha256": "eb57572aa74529f393088aeec95f9e55412b6f8b30eac6a0cc00ed513c63f497",
+  "expected_tool": "extract_eudyan_pdf_tables",
+  "expected_tool_args": {
+    "path": "data/corpus/eudyan/eudyan-data-2025-26.pdf",
+    "strategy": "pdfplumber"
+  },
+  "expected_trajectory": [
+    "inspect_scanned_pdf",
+    "extract_eudyan_pdf_tables",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "eudyan_hp_stats",
+    "crop_id": "CROP_MANGO",
+    "district_id": "HP_KANGRA",
+    "district_lgd_code": 18,
+    "year": "2025-26",
+    "season": "Annual",
+    "unit": "ha",
+    "page": 1
+  }
+}

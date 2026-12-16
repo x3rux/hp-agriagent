@@ -1,0 +1,28 @@
+{
+  "case_id": "case_020",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "input_sha256": "0051161352e8c158549747c903d85cb03a7079e2b73a467d6e35972670a1b0b7",
+  "expected_tool": "pymupdf+rapidocr_hybrid",
+  "expected_tool_args": {
+    "source_id": "icar_cpri_shimla",
+    "local_path": "data/corpus/icarcpri/potato_varieties.pdf"
+  },
+  "expected_trajectory": [
+    "pymupdf+rapidocr_hybrid",
+    "structured_domain_extractor",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "icar_cpri_shimla",
+    "crop_id": "CROP_POTATO",
+    "district_id": "HP_SHIMLA",
+    "district_lgd_code": 24,
+    "variety_name": "Kufri Badshah",
+    "release_year": 1979,
+    "yield_t_per_ha": 32.5,
+    "unit": "t/ha",
+    "page": 8
+  }
+}

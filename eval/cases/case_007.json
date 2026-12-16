@@ -1,0 +1,11 @@
+{
+  "case_id": "case_007",
+  "agent": "stats_tables_agent",
+  "source_group": "csv_national_portals",
+  "language": "en",
+  "source_id": "nhb_statistics",
+  "document_id": "doc_nhb_stats",
+  "input_file": "data/corpus/nhb/hp_horticulture_nhb.csv",
+  "input_snippet": "NHB State Horticulture Statistics | Himachal Pradesh | Apple 2023-24 | Area: 115680 Ha | Production: 612400 MT",
+  "input_sha256": "afe329daf50b82f4983e8977d494337b2f9fe37143dea8ae8ed5ebc3e706b987"
+}

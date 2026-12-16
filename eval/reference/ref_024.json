@@ -1,0 +1,27 @@
+{
+  "case_id": "case_024",
+  "agent": "advisory_registry_agent",
+  "source_group": "hindi_sources",
+  "language": "hi",
+  "input_sha256": "aaf0f3bc7407909364947ad52db46109bb20bc0bb91e4c4db9100315c7f7932f",
+  "expected_tool": "translate_hindi_bulletin",
+  "expected_tool_args": {
+    "source_id": "imd_shimla_weather",
+    "local_path": "data/corpus/imd/Agro-Advisory-Service-Bulletin-Hindi.pdf"
+  },
+  "expected_trajectory": [
+    "pymupdf+rapidocr_hybrid",
+    "translate_hindi_bulletin",
+    "structured_domain_extractor",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "imd_shimla_weather",
+    "district_id": "HP_SHIMLA",
+    "district_lgd_code": 24,
+    "month": "Oct",
+    "parameter": "agro_advisory",
+    "translated_from_hindi": true,
+    "page": 2
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "case_id": "case_003",
+  "agent": "stats_tables_agent",
+  "source_group": "eudyan_pdf_english",
+  "language": "en",
+  "source_id": "eudyan_hp_stats",
+  "document_id": "doc_eudyan_data_2025_26",
+  "input_file": "data/corpus/eudyan/eudyan-data-2025-26.pdf",
+  "input_snippet": "Area & Production Data 2025-26 | Split Header ['Hamirpu', 'rKangra'] -> Repaired ['Hamirpur', 'Kangra'] | Mango | Kangra Area: 21895 Ha",
+  "input_sha256": "eb57572aa74529f393088aeec95f9e55412b6f8b30eac6a0cc00ed513c63f497"
+}

@@ -1,0 +1,26 @@
+{
+  "case_id": "case_005",
+  "agent": "stats_tables_agent",
+  "source_group": "eudyan_xlsx_english",
+  "language": "en",
+  "input_sha256": "2f4b82f699af099457ccb0d7f22f28b212d79b0bcef633483cb05aeda9266f52",
+  "expected_tool": "extract_eudyan_timeseries_xlsx",
+  "expected_tool_args": {
+    "path": "data/corpus/eudyan/dw-area-1991-to-2025.xlsx",
+    "metric": "area"
+  },
+  "expected_trajectory": [
+    "extract_eudyan_timeseries_xlsx",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "eudyan_hp_stats",
+    "crop_id": "CROP_APPLE",
+    "district_id": "HP_KINNAUR",
+    "district_lgd_code": 19,
+    "year": "2024-25",
+    "season": "Annual",
+    "area_ha": 10937.0,
+    "unit": "ha"
+  }
+}

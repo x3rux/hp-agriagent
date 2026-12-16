@@ -1,0 +1,11 @@
+{
+  "case_id": "case_015",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "source_id": "eudyan_apple_spray",
+  "document_id": "doc_eudyan_apple_spray_2026",
+  "input_file": "data/corpus/eudyan/1699-horti-2026-eng.pdf",
+  "input_snippet": "Points for consideration (p. 6): Drench basin area with Chlorpyriphos after harvesting @ 4ml/L water for Woolly Apple Aphid and Root Borer; spray 5% urea on fallen leaves.",
+  "input_sha256": "260d4f30dbc8755ab0b3be3550bc51a025fe3ac35919d113b6f55b2f4dd8692a"
+}

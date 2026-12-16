@@ -1,0 +1,11 @@
+{
+  "case_id": "case_026",
+  "agent": "normalizer_agent",
+  "source_group": "entity_lgd_normalization",
+  "language": "en",
+  "source_id": "eudyan_hp_stats",
+  "document_id": "doc_eudyan_area_2024_25",
+  "input_file": "schema/gazetteer.py",
+  "input_snippet": "Normalize abbreviated district 'L/Spiti' / 'Lahul & Spiti' -> HP_LAHAUL_SPITI with official LGD code 21",
+  "input_sha256": "bf46621750f0cbd5b9967a21f12fe5a4106ae6061a6816a9c0868888364a8112"
+}

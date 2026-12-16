@@ -1,0 +1,11 @@
+{
+  "case_id": "case_013",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "source_id": "eudyan_apple_spray",
+  "document_id": "doc_eudyan_apple_spray_2026",
+  "input_file": "data/corpus/eudyan/1699-horti-2026-eng.pdf",
+  "input_snippet": "SPRAY SCHEDULE YEAR 2026 (APPLE) | 1. Green Tip | Captan 50 WP 600gm or Dodine 65 WP 200gm per 200 L water | Effective against Scab",
+  "input_sha256": "9a0532dbbaf328dbee2ced13da337aba4d24d792e122be316853ed3e7da7b121"
+}

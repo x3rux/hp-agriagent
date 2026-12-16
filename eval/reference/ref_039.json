@@ -1,0 +1,24 @@
+{
+  "case_id": "case_039",
+  "agent": "normalizer_agent",
+  "source_group": "entity_normalization",
+  "language": "en",
+  "input_sha256": "7b1f3d9b2411b2f3c293305bbb77c38e29eac704ab3337b304a5158512199a49",
+  "expected_tool": "normalize_and_load_advisory_records",
+  "expected_tool_args": {
+    "collection_name": "weather",
+    "district": "Shimla",
+    "month": "Feb"
+  },
+  "expected_trajectory": [
+    "resolve_district",
+    "normalize_and_load_advisory_records"
+  ],
+  "reference_fields": {
+    "crop_id": null,
+    "district_id": "HP_SHIMLA",
+    "district_lgd_code": 24,
+    "missing_reason": "not_applicable_meteorological_observation",
+    "validation_status": "valid"
+  }
+}

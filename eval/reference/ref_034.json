@@ -1,0 +1,23 @@
+{
+  "case_id": "case_034",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_fault_recovery",
+  "language": "en",
+  "input_sha256": "712aed9168a4df38418eafc13936ffb7143c5ede948acc7441a6f101afcefe23",
+  "expected_tool": "advisory_registry_agent",
+  "expected_tool_args": {
+    "source_id": "eudyan_apple_spray",
+    "fault_inject": "timeout"
+  },
+  "expected_trajectory": [
+    "route_classifier",
+    "advisory_registry_agent",
+    "advisory_registry_agent"
+  ],
+  "reference_fields": {
+    "route": "advisory_registry_agent",
+    "status": "completed",
+    "retry_count": 2,
+    "fault_recovered": true
+  }
+}

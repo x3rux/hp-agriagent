@@ -1,0 +1,100 @@
+{
+  "timestamp": "2026-11-24T18:56:04.561703+00:00",
+  "elapsed_seconds": 12.047,
+  "mode": "targeted_input",
+  "inputs_processed": 1,
+  "fault_inject": "permanent_failure",
+  "use_llm": false,
+  "use_adapter": false,
+  "collection_counts": {
+    "districts": 13,
+    "crops": 68,
+    "units": 9,
+    "sources": 14,
+    "documents": 41,
+    "extraction_runs": 87,
+    "crop_production": 17764,
+    "trade_exports": 10,
+    "advisories": 27,
+    "variety_registry": 71,
+    "seed_catalogue": 12,
+    "weather": 14,
+    "market_prices": 6,
+    "storage_facilities": 2,
+    "crop_insurance": 2
+  },
+  "showcase": {},
+  "runs": [
+    {
+      "run_id": "supervisor_run_doc_agmarknet_hp_permanent_failure",
+      "source_id": "agmarknet_hp_prices",
+      "document_id": "doc_agmarknet_hp",
+      "route": "dynamic_portal_agent",
+      "modality": "manifest_known",
+      "domain": "dynamic_portal",
+      "status": "escalated",
+      "retry_count": 2,
+      "errors": [
+        "Dispatch error (attempt 1): [FAULT_INJECTION:permanent_failure] Unrecoverable upstream portal outage on attempt 1.",
+        "Dispatch error (attempt 2): [FAULT_INJECTION:permanent_failure] Unrecoverable upstream portal outage on attempt 2.",
+        "Max retries exhausted or manual intervention required for agmarknet_hp_prices (doc_agmarknet_hp). Gracefully degraded and logged to extraction_runs.manual_interventions."
+      ],
+      "trajectory": [
+        {
+          "node": "classify_node",
+          "tool": "route_classifier",
+          "args": {
+            "source_id": "agmarknet_hp_prices",
+            "document_id": "doc_agmarknet_hp",
+            "url": "https://agmarknet.gov.in",
+            "local_path": ""
+          },
+          "output": {
+            "modality": "manifest_known",
+            "domain": "dynamic_portal",
+            "route": "dynamic_portal_agent"
+          }
+        },
+        {
+          "node": "dispatch_node",
+          "tool": "dynamic_portal_agent",
+          "args": {
+            "source_id": "agmarknet_hp_prices",
+            "document_id": "doc_agmarknet_hp",
+            "attempt": 1,
+            "fault_inject": "permanent_failure"
+          },
+          "output": {
+            "status": "failed",
+            "error": "Dispatch error (attempt 1): [FAULT_INJECTION:permanent_failure] Unrecoverable upstream portal outage on attempt 1."
+          }
+        },
+        {
+          "node": "dispatch_node",
+          "tool": "dynamic_portal_agent",
+          "args": {
+            "source_id": "agmarknet_hp_prices",
+            "document_id": "doc_agmarknet_hp",
+            "attempt": 2,
+            "fault_inject": "permanent_failure"
+          },
+          "output": {
+            "status": "failed",
+            "error": "Dispatch error (attempt 2): [FAULT_INJECTION:permanent_failure] Unrecoverable upstream portal outage on attempt 2."
+          }
+        },
+        {
+          "node": "fallback_node",
+          "tool": "escalate_manual_intervention",
+          "args": {
+            "source_id": "agmarknet_hp_prices",
+            "document_id": "doc_agmarknet_hp"
+          },
+          "output": {
+            "status": "manual_required"
+          }
+        }
+      ]
+    }
+  ]
+}

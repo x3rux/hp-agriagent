@@ -1,0 +1,11 @@
+{
+  "case_id": "case_002",
+  "agent": "stats_tables_agent",
+  "source_group": "eudyan_pdf_english",
+  "language": "en",
+  "source_id": "eudyan_hp_stats",
+  "document_id": "doc_eudyan_prod_2024_25",
+  "input_file": "data/corpus/eudyan/production-2024-25-1.pdf",
+  "input_snippet": "District Wise Production Of Different Fruits in H.P. (2024-25) | Apple | Shimla: 281246 MT | Kinnaur: 96636 MT | Kullu: 79917 MT",
+  "input_sha256": "15251fb9d6aae237cd722771abca05496c1ca7b78c4bb68aadbba8e8256abbaa"
+}

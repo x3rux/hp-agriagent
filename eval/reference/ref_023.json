@@ -1,0 +1,28 @@
+{
+  "case_id": "case_023",
+  "agent": "advisory_registry_agent",
+  "source_group": "advisory_english",
+  "language": "en",
+  "input_sha256": "041c7b5736cfff4ea551d90c9dbad9d9d34474a45d251dbbba2663769134e5f7",
+  "expected_tool": "pymupdf+rapidocr_hybrid",
+  "expected_tool_args": {
+    "source_id": "imd_shimla_weather",
+    "local_path": "data/corpus/imd/cli_shimla.pdf"
+  },
+  "expected_trajectory": [
+    "pymupdf+rapidocr_hybrid",
+    "structured_domain_extractor",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "imd_shimla_weather",
+    "district_id": "HP_SHIMLA",
+    "district_lgd_code": 24,
+    "month": "Jan",
+    "max_temp_c": 10.3,
+    "min_temp_c": 2.5,
+    "rainfall_mm": 53.4,
+    "frost_alert": true,
+    "page": 81
+  }
+}

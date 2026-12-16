@@ -1,0 +1,42 @@
+# PyTorch CUDA 12.4 wheel repository (ensures GPU EasyOCR & LoRA fine-tuning on Windows/Linux; falls back gracefully on CPU-only machines)
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+# Core LangChain, LangGraph, LangSmith & Ollama
+langchain>=0.2.0
+langchain-core>=0.2.0
+langchain-ollama>=0.1.0
+langgraph>=0.1.0
+langsmith>=0.1.0
+
+# Database & Schema Validation
+pymongo>=4.7.0
+mongomock>=4.1.2
+pydantic>=2.7.0
+python-dotenv>=1.0.0
+
+# Web, PDF, Spreadsheet & Table Extraction
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+pypdf>=4.2.0
+pymupdf>=1.24.0
+pdfplumber>=0.11.0
+openpyxl>=3.1.0
+pandas>=2.2.0
+
+# OCR & Entity Resolution
+pytesseract>=0.3.10
+easyocr>=1.7.2
+rapidocr-onnxruntime>=1.4.0
+pillow>=10.0.0
+rapidfuzz>=3.9.0
+tabulate>=0.9.0
+
+# Evaluation & LoRA / QLoRA Fine-Tuning (Phase 2 M8 & M18)
+agentevals>=0.0.9
+torch>=2.2.0
+torchvision>=0.17.0
+transformers>=4.40.0
+peft>=0.11.0
+datasets>=2.19.0
+accelerate>=0.30.0

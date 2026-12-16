@@ -1,0 +1,11 @@
+{
+  "case_id": "case_044",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_routing",
+  "language": "en",
+  "source_id": "unseen_missing_spray_404",
+  "document_id": "doc_unseen_missing_404",
+  "input_file": "",
+  "input_snippet": "Supervisor attempt nonexistent unseen advisory path 'data/corpus/missing_spray_404.pdf', retry twice without corpus substitution, and escalate to manual_required.",
+  "input_sha256": "73c91a2ce249872b1c0311f025ae469042cc3bf21c8de22aea9dafba66367486"
+}

@@ -1,0 +1,23 @@
+{
+  "case_id": "case_043",
+  "agent": "supervisor_agent",
+  "source_group": "orchestration_routing",
+  "language": "en",
+  "input_sha256": "63b4671adaf93d1ae2641fb976c9816fbe36e67d0f92f889a90bbbde2c0032cf",
+  "expected_tool": "advisory_registry_agent",
+  "expected_tool_args": {
+    "source_id": "cskhpkv_palampur",
+    "fault_inject": "missing_field"
+  },
+  "expected_trajectory": [
+    "route_classifier",
+    "advisory_registry_agent",
+    "advisory_registry_agent"
+  ],
+  "reference_fields": {
+    "route": "advisory_registry_agent",
+    "status": "completed",
+    "retry_count": 2,
+    "fault_recovered": true
+  }
+}

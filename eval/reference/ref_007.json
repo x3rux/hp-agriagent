@@ -1,0 +1,24 @@
+{
+  "case_id": "case_007",
+  "agent": "stats_tables_agent",
+  "source_group": "csv_national_portals",
+  "language": "en",
+  "input_sha256": "afe329daf50b82f4983e8977d494337b2f9fe37143dea8ae8ed5ebc3e706b987",
+  "expected_tool": "extract_csv_stat_table",
+  "expected_tool_args": {
+    "path": "data/corpus/nhb/hp_horticulture_nhb.csv"
+  },
+  "expected_trajectory": [
+    "extract_csv_stat_table",
+    "normalizer_validator_loader"
+  ],
+  "reference_fields": {
+    "source_id": "nhb_statistics",
+    "crop_id": "CROP_APPLE",
+    "district_id": "HP_STATE",
+    "district_lgd_code": 2,
+    "year": "2023-24",
+    "season": "Annual",
+    "unit": "ha & MT"
+  }
+}

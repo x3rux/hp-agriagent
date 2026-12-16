@@ -1,0 +1,21 @@
+{
+  "case_id": "case_040",
+  "agent": "normalizer_agent",
+  "source_group": "entity_normalization",
+  "language": "en",
+  "input_sha256": "dd4c798463091dc3f73af78c89ddbfb72aafdd39cff44a19852b040b0c88f92a",
+  "expected_tool": "validate_and_derive",
+  "expected_tool_args": {
+    "crop_id": "CROP_APPLE",
+    "district_id": "HP_SHIMLA",
+    "area_ha": -15.0
+  },
+  "expected_trajectory": [
+    "validate_and_derive"
+  ],
+  "reference_fields": {
+    "rejected": true,
+    "records_valid": 0,
+    "records_rejected": 1
+  }
+}
